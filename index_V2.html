@@ -1,0 +1,1531 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shivam Joshi · Data and AI</title>
+<meta name="description" content="Shivam Joshi, data analyst and data scientist in Toronto. Six end-to-end projects in banking, healthcare, IT consulting, telecom, security and mining, each with code, results and a decision memo.">
+<link rel="canonical" href="https://shivam3090.github.io/">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Shivam Joshi","jobTitle":"Data Analyst and Data Scientist","address":{"@type":"PostalAddress","addressLocality":"Toronto","addressRegion":"ON","addressCountry":"CA"},"alumniOf":"Northeastern University","url":"https://shivam3090.github.io/","sameAs":["https://www.linkedin.com/in/shivamjoshi0312/","https://github.com/Shivam3090"]}</script>
+<meta property="og:title" content="Shivam Joshi · Data and AI">
+<meta property="og:description" content="Data scientist and analyst in Toronto. Six end-to-end projects with code, results and decision memos.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://shivam3090.github.io/">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23111'/%3E%3Ctext x='32' y='42' font-family='Arial' font-size='28' font-weight='700' fill='%23fff' text-anchor='middle'%3ESJ%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE premium personal portfolio for a senior data and AI practitioner, quiet and confident
+   IDEA a Canadian survey sheet: contour lines, benchmarks at real coordinates, each project a surveyed site
+   PICTURE generated topographic contours across the hero with six benchmark pins, one per project city
+   COLOUR deep lake #0b1f2a, glacier paper #f2f6f7, white cards, maple red #d52b1e as the single accent
+   TYPE Instrument Serif for display and big figures, Inter for text and labels
+   LAYOUT hero map full bleed with the title in its quiet upper-left; work as a two-column card grid; projects open on a deep band */
+:root{color-scheme:light dark;--bg:light-dark(#f2f6f7,#0a1820);--ink:light-dark(#0b1f2a,#e4eef1);--card:light-dark(#ffffff,#0f2430);--panel:light-dark(#ffffff,#0f2430);--paper:light-dark(#e6eef1,#0d1e27);--line:light-dark(#c6d5db,#23404d);--mute:light-dark(#46606b,#9bb3bd);--acc:#d52b1e;--accT:light-dark(#b3200f,#ff6e60);--q:light-dark(#8aa1ab,#6c8794);--ok:light-dark(#1d6b4a,#5ccf98);--steel:light-dark(#dde7eb,#173342)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+.deep{--bg:#0b1f2a;--ink:#e8f1f4;--card:#12303e;--panel:#12303e;--line:#2c4a58;--mute:#a3bac3;--accT:#ff7366;--q:#6f8d9a;--steel:#1a3a49;background:var(--bg);color:var(--ink);color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.62 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,.disp{font-family:"Instrument Serif",Georgia,"Times New Roman",serif;font-weight:400;letter-spacing:-.01em;line-height:1.02;margin:0}
+h3{font:600 18px/1.25 Inter,system-ui,sans-serif;letter-spacing:-.01em;margin:0 0 8px}
+h1{font-size:clamp(40px,5.2vw,68px);text-wrap:balance;max-width:20ch}
+h2{font-size:clamp(32px,3.6vw,46px);text-wrap:balance;margin-bottom:14px}
+p{margin:0 0 12px;max-width:68ch}
+a{color:inherit}
+.band{padding-block:clamp(36px,5vw,80px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.paper{background:var(--paper)}
+.steel{background:var(--paper)}
+.mute{color:var(--mute)}
+.small{font-size:14px}
+.top{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:22px;padding:0 max(5vw,16px);min-height:62px;background:color-mix(in srgb,#0b1f2a 92%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);color:#e8f1f4;border-bottom:1px solid #22404e}
+.brand{font:400 24px/1 "Instrument Serif",Georgia,serif;text-decoration:none;white-space:nowrap;display:flex;align-items:center;gap:10px}
+.brand b{width:22px;height:22px;border:1.5px solid #e8f1f4;border-radius:50%;display:grid;place-items:center}
+.brand b::after{content:"";width:8px;height:8px;border-radius:50%;background:var(--acc)}
+.nav{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none;flex:1}
+.nav a:first-child{margin-left:auto}
+.nav a{flex:none;text-decoration:none;font-size:14.5px;padding:8px 12px;border-radius:30px;color:#a9c0c9;min-height:40px;display:flex;align-items:center}
+.nav a:hover{color:#fff;background:#173544}
+.nav a.on{color:#0b1f2a;background:#e8f1f4;font-weight:600}
+.view{display:none}
+.view.on{display:block}
+.lede{font-size:18.5px;max-width:58ch;margin-top:18px;line-height:1.55}
+.note{font-size:13.5px;color:var(--mute);margin-top:14px;max-width:80ch}
+/* hero survey sheet */
+.hero{position:relative;overflow:hidden;min-height:min(86svh,760px);display:grid;align-content:start;padding-top:clamp(40px,6vw,88px)}
+.hero canvas{position:absolute;inset:0;width:100%;height:100%}
+.hero .wrap{position:relative;width:100%}
+.hero h1{font-size:clamp(44px,6.4vw,84px);max-width:13ch}
+.hero .lede{color:#c3d4da}
+.kick{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 20px;border-radius:30px;text-decoration:none;font-weight:600;font-size:15px;border:1px solid #e8f1f4}
+.btn.solid{background:#e8f1f4;color:#0b1f2a}
+.btn:hover{background:#fff;color:#0b1f2a}
+.hero .wrap.hz{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:24px;align-items:stretch}
+.pins{position:relative;min-height:460px}
+.pin{position:absolute;transform:translate(-11px,-11px);display:flex;align-items:center;gap:10px;text-decoration:none;pointer-events:auto;color:#e8f1f4}
+.pin i{width:22px;height:22px;border-radius:50%;border:1.5px solid #fff;display:grid;place-items:center;flex:none;background:#0b1f2a}
+.pin i::after{content:"";width:8px;height:8px;border-radius:50%;background:var(--acc)}
+.pin span{font-size:13.5px;line-height:1.3;background:color-mix(in srgb,#0b1f2a 82%,transparent);padding:4px 8px;border-radius:4px;white-space:nowrap}
+.pin span b{display:block;font-weight:600;font-size:14px}
+.pin span em{font-style:normal;color:#8fb0bc;font-size:12.5px;font-variant-numeric:tabular-nums}
+.pin:hover i,.pin:focus-visible i{background:var(--acc)}
+.pin.l{flex-direction:row-reverse;transform:translate(calc(-100% + 11px),-11px)}
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid #2c4a58;position:relative;margin-top:auto}
+.facts div{padding:18px 18px 22px 0}
+.facts b{display:block;font:400 clamp(34px,3.6vw,48px)/1 "Instrument Serif",Georgia,serif}
+.facts span{font-size:13.5px;color:#a3bac3}
+/* work cards */
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin-top:30px}
+.card{display:grid;grid-template-rows:auto auto 1fr auto;gap:10px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:clamp(20px,2.4vw,30px);text-decoration:none;transition:transform .25s,box-shadow .25s,border-color .25s}
+.card:hover{transform:translateY(-3px);border-color:var(--ink);box-shadow:0 14px 34px -22px rgba(11,31,42,.45)}
+.card .sec{display:flex;justify-content:space-between;gap:12px;font-size:13.5px;color:var(--mute)}
+.card .sec em{font-style:normal;font-variant-numeric:tabular-nums;white-space:nowrap}
+.card .t{font:400 clamp(26px,2.4vw,32px)/1.08 "Instrument Serif",Georgia,serif}
+.card .f{align-self:start;display:flex;align-items:flex-end;gap:16px;flex-wrap:wrap}
+.card .n{font:400 clamp(42px,4.2vw,58px)/.95 "Instrument Serif",Georgia,serif;color:var(--accT);white-space:nowrap}
+.card .f p{font-size:14.5px;color:var(--mute);margin:0;flex:1 1 14em}
+.card .sp{height:70px;position:relative;border-top:1px solid var(--line);margin-top:6px}
+.card .sp svg{position:absolute;inset:8px 0 0;width:100%;height:calc(100% - 8px)}
+.card .go{display:flex;justify-content:space-between;align-items:center;font-size:14px;font-weight:600}
+.card .go small{font-weight:400;color:var(--mute)}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;margin-top:26px}
+.steps div{border-top:2px solid var(--ink);padding-top:14px}
+.steps b{display:block;font:400 26px/1.1 "Instrument Serif",Georgia,serif;margin-bottom:8px}
+.steps p{font-size:15px;color:var(--mute)}
+.grid2{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:clamp(20px,3vw,44px)}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+.grid3 h3{font:400 26px/1.1 "Instrument Serif",Georgia,serif}
+table{border-collapse:collapse;width:100%;font-size:14.5px}
+th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:600;font-size:13.5px;color:var(--mute)}
+td.r,th.r{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.scroll{overflow-x:auto}
+.dot{display:inline-block;width:12px;height:12px;border-radius:50%;background:var(--acc)}
+.dot.h{background:transparent;border:1.5px solid var(--q)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:18px}
+.chips span{font-size:13px;padding:4px 11px;border:1px solid var(--line);border-radius:30px;white-space:nowrap}
+.phead{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(24px,4vw,60px);align-items:end}
+.phead h1{font-size:clamp(38px,4.6vw,62px);max-width:18ch}
+.phead .lede{color:var(--mute)}
+.sector{font-size:14px;color:var(--mute);margin-bottom:14px;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.sector::before{content:"";width:10px;height:10px;border-radius:50%;background:var(--acc);box-shadow:0 0 0 4px color-mix(in srgb,var(--acc) 30%,transparent)}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(9.5em,1fr));gap:0;border-top:1px solid var(--ink)}
+.phead .kpis{grid-template-columns:repeat(2,minmax(0,1fr))}
+.kpi{padding:12px 14px 14px 0;border-bottom:1px solid var(--line)}
+.kpi .n{font:400 clamp(30px,3.2vw,44px)/1 "Instrument Serif",Georgia,serif;font-variant-numeric:tabular-nums;white-space:nowrap}
+.kpi .n.a{color:var(--accT)}
+.kpi .l{font-size:13.5px;color:var(--mute);line-height:1.35;margin-top:6px}
+#ab-k .n{font-size:clamp(26px,2.5vw,34px)}
+.demo{display:grid;grid-template-columns:minmax(260px,1fr) minmax(0,2.3fr);gap:22px;align-items:start}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:20px}
+.ctl label{display:flex;justify-content:space-between;gap:10px;font-size:14px;font-weight:500;margin:14px 0 4px}
+.ctl label:first-of-type{margin-top:4px}
+.ctl label output{font-variant-numeric:tabular-nums;font-weight:600;white-space:nowrap}
+.ctl label.ck{justify-content:flex-start;align-items:center;gap:10px;font-weight:400;min-height:40px;margin:6px 0}
+.ctl h3{font:400 24px/1.1 "Instrument Serif",Georgia,serif}
+input[type=range]{width:100%;height:36px;accent-color:var(--acc);margin:0}
+input[type=number],select{font:16px Inter,sans-serif;padding:9px 11px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);width:100%;min-height:44px}
+input[type=checkbox]{width:20px;height:20px;accent-color:var(--acc);flex:none}
+.in{display:flex;align-items:center;gap:6px}
+.in span{color:var(--mute);font-size:14px}
+button{font:600 14.5px Inter,sans-serif;min-height:46px;padding:10px 16px;border-radius:30px;border:1px solid var(--ink);background:var(--ink);color:var(--bg);cursor:pointer;margin-top:16px;width:100%}
+button.ghost{background:transparent;color:var(--ink)}
+button:hover{opacity:.88}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.btns{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px}
+figure{margin:0}
+figcaption{font:600 15px/1.3 Inter,sans-serif;margin:20px 0 6px}
+figcaption span{font-weight:400;font-size:13.5px;color:var(--mute);display:block;margin-top:2px}
+.fig{position:relative;min-height:300px}
+.fig.s{min-height:200px}
+.fig>svg,.fig>canvas{position:absolute;inset:0;width:100%;height:100%}
+svg text{font:13px Inter,sans-serif;fill:var(--mute);paint-order:stroke;stroke:var(--bg);stroke-width:4px;stroke-linejoin:round}
+svg text.lab{fill:var(--ink);font-weight:600}
+svg text.labA{fill:var(--accT);font-weight:600}
+.grid{stroke:var(--line);stroke-width:1;opacity:.7}
+.base{stroke:var(--ink);stroke-width:1}
+.ln{fill:none;stroke-width:2.5;stroke-linejoin:round}
+.c-acc{stroke:var(--acc)}
+.c-q{stroke:var(--q)}
+.c-ink{stroke:var(--ink)}
+.dash{stroke-dasharray:5 4}
+.bar-q{fill:var(--steel);stroke:var(--q);stroke-width:.5}
+.bar-acc{fill:var(--acc)}
+.mk{stroke:var(--ink);stroke-width:1;stroke-dasharray:3 3}
+.pt{fill:var(--acc);stroke:var(--bg);stroke-width:2}
+.cm{display:grid;grid-template-columns:auto minmax(0,1fr) minmax(0,1fr);gap:4px;margin-top:16px;font-size:13.5px}
+.cm div{padding:8px;background:var(--bg);border:1px solid var(--line);border-radius:6px;font-variant-numeric:tabular-nums;text-align:right}
+.cm .h{background:transparent;border:0;color:var(--mute);text-align:left;padding:6px 4px}
+.cm .g{border-color:var(--ok)}
+.cm .b{border-color:var(--acc)}
+.story{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(24px,4vw,64px)}
+.story h3{font:400 28px/1.1 "Instrument Serif",Georgia,serif;margin:30px 0 10px}
+.story h3:first-child{margin-top:0}
+.story ul{padding-left:20px;margin:0 0 12px;max-width:68ch}
+.story li{margin-bottom:7px}
+.flow{display:grid;gap:0}
+.st{display:grid;grid-template-columns:28px minmax(0,1fr);gap:12px;padding-bottom:16px;position:relative}
+.st::before{content:"";position:absolute;left:13px;top:24px;bottom:0;width:1.5px;background:var(--line)}
+.st:last-child::before{display:none}
+.st i{width:28px;height:28px;border-radius:50%;border:1.5px solid var(--ink);background:var(--bg);display:block;position:relative}
+.st.hot i{background:var(--acc);border-color:var(--acc)}
+.st b{display:block;font-weight:600;font-size:15.5px}
+.st span{font-size:14px;color:var(--mute)}
+details{border-top:1px solid var(--line);padding:4px 0}
+details:last-of-type{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;font-weight:600;padding:10px 0;min-height:44px;display:flex;align-items:center}
+details p,details ul{font-size:15.5px}
+pre{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:14px;font:13.5px/1.5 ui-monospace,SFMono-Regular,Menlo,monospace;overflow-x:auto;margin:6px 0 12px}
+code{overflow-wrap:anywhere}
+.why{border-left:2px solid var(--acc);padding:4px 0 4px 16px;margin:18px 0}
+.rows{display:grid;gap:7px}
+.row{display:grid;grid-template-columns:minmax(0,9.5em) minmax(0,1fr) 4.2em;gap:10px;align-items:center;font-size:14px}
+.row .tr{height:14px;background:var(--bg);border:1px solid var(--line);border-radius:10px;position:relative;overflow:hidden}
+.row .tr b{position:absolute;inset:0 auto 0 0;background:var(--q)}
+.row .tr b.a{background:var(--acc)}
+.row .tr u{position:absolute;top:-2px;bottom:-2px;width:2px;background:var(--ink)}
+.row .v{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.mapbox{position:relative;aspect-ratio:80/50;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--bg)}
+.mapbox canvas{position:absolute;inset:0;width:100%;height:100%}
+.legend{display:flex;flex-wrap:wrap;gap:14px;font-size:13.5px;color:var(--mute);margin-top:8px;align-items:center}
+.legend i{display:inline-block;width:12px;height:12px;margin-right:6px;vertical-align:-1px}
+.ramp{width:90px!important;height:10px!important;background:linear-gradient(90deg,var(--paper),#9aa6ae,#3a4248,#e8251a)}
+.feed{height:220px;overflow:hidden;font:13px/1.65 ui-monospace,SFMono-Regular,Menlo,monospace;background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:8px 10px}
+.feed div{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.feed .x{color:var(--accT);font-weight:600}
+.tag{display:inline-block;font-size:12.5px;padding:1px 8px;border-radius:10px;border:1px solid var(--line);white-space:nowrap}
+.tag.t{border-color:var(--acc);color:var(--accT)}
+.pipe{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px}
+.stn{border:1px solid var(--line);border-radius:10px;padding:12px;background:var(--card);transition:border-color .2s,box-shadow .2s;font-size:13.5px}
+.stn b{display:block;font:400 22px/1.1 "Instrument Serif",Georgia,serif;margin-bottom:4px}
+.stn.run{border-color:var(--acc);box-shadow:0 0 0 2px var(--acc)}
+.stn.done{border-color:var(--ok)}
+.stn.warn{border-color:var(--acc);background:color-mix(in srgb,var(--acc) 8%,var(--card))}
+.pass{color:var(--ok);font-weight:600}
+.fail{color:var(--accT);font-weight:600}
+.heat td.r{font-size:13.5px}
+#te-dq{min-width:620px}
+#so-q{min-width:560px}
+.cta{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:40px;align-items:end}
+.cta h2{font-size:clamp(40px,5vw,68px);max-width:14ch}
+.contact{display:grid;gap:0;border-top:1px solid #2c4a58}
+.contact div{display:flex;justify-content:space-between;gap:12px;padding:14px 0;border-bottom:1px solid #2c4a58;font-size:15px}
+.contact span{color:#a3bac3}
+.fine{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;font-size:13px;color:#8fa9b3;margin-top:46px}
+@media (prefers-reduced-motion:reduce){.stn,.card{transition:none}.card:hover{transform:none}}
+@media(max-width:1000px){.hero .wrap.hz{grid-template-columns:minmax(0,1fr)}.pins{min-height:0;height:380px}}
+@media(max-width:980px){.demo{grid-template-columns:minmax(0,1fr)}.pipe{grid-template-columns:repeat(3,minmax(0,1fr))}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:860px){.cards{grid-template-columns:minmax(0,1fr)}.facts{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:760px){.grid2,.phead,.story,.grid3,.cta{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){body{font-size:16px}.hero{min-height:0}.pins{height:340px}.pin span em{display:none}table{font-size:13px}th,td{padding:6px 4px}.pipe{grid-template-columns:repeat(2,minmax(0,1fr))}.row{grid-template-columns:minmax(0,7.5em) minmax(0,1fr) 3.8em}.top{gap:10px}.steps{grid-template-columns:minmax(0,1fr)}}
+
+/* bento home */
+.home{display:flex;flex-direction:column}
+.hb{padding-top:clamp(20px,3vw,36px);padding-bottom:clamp(20px,3vw,36px)}
+.bento{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-template-areas:"hero hero avail time" "hero hero map map" "m1 m2 m3 yt";gap:14px}
+.tile{position:relative;overflow:hidden;border-radius:18px;background:var(--card);border:1px solid var(--line);padding:clamp(18px,2vw,26px);text-decoration:none;display:flex;flex-direction:column;gap:6px;min-height:150px}
+.tile.deep{border-color:#1c3a48}
+a.tile{transition:transform .25s,border-color .25s}
+a.tile:hover{transform:translateY(-3px);border-color:var(--ink)}
+.t-hero{grid-area:hero;min-height:520px;justify-content:flex-end;padding:clamp(22px,3vw,40px)}
+.t-hero canvas{position:absolute;inset:0;width:100%;height:100%}
+.hin{position:relative}
+.t-hero h1{font-size:clamp(38px,4.6vw,64px);max-width:15ch;margin-top:10px}
+.t-hero .lede{color:#c3d4da;font-size:17.5px}
+.who{font-size:14.5px;color:#a3bac3;margin:18px 0 0}
+.seg{display:inline-flex;background:#0f2a37;border:1px solid #2c4a58;border-radius:40px;padding:4px;gap:4px;flex-wrap:wrap}
+.seg button{margin:0;width:auto;min-height:40px;padding:8px 16px;border-radius:30px;background:transparent;border:0;color:#a9c0c9;font-weight:600;font-size:14px}
+.seg button[aria-pressed=true]{background:#e8f1f4;color:#0b1f2a}
+.t-avail{grid-area:avail}
+.t-time{grid-area:time}
+.t-map{grid-area:map;min-height:260px;padding:0;background:#0b1f2a}
+.t-map .pins{position:absolute;inset:16px 16px 40px;min-height:0;height:auto}
+.t-map .cap{position:absolute;left:18px;bottom:12px;margin:0;font-size:13px;color:#a3bac3}
+.t-map .pin span{padding:2px 7px}
+.t-map .pin span br,.t-map .pin span em,.t-map .pin span small{display:none}
+.tile b{font:400 clamp(30px,3vw,44px)/1 "Instrument Serif",Georgia,serif}
+.t-avail b,.t-time b{font-size:clamp(30px,2.8vw,40px)}
+.tile p{margin:0;font-size:14.5px;color:var(--mute)}
+.tile>span{margin-top:auto;font-size:14px;font-weight:600}
+.t-m b{color:var(--accT)}
+.t-yt{grid-area:yt;background:var(--acc);border-color:var(--acc);color:#fff}
+.t-yt p{color:#ffe1dd}
+.t-yt b{font-size:clamp(26px,2.4vw,34px)}
+.live{width:12px;height:12px;border-radius:50%;background:#1fbf6f;box-shadow:0 0 0 0 rgba(31,191,111,.6);animation:pulse 2s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 12px rgba(31,191,111,0)}100%{box-shadow:0 0 0 0 rgba(31,191,111,0)}}
+.sh{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:end;margin-bottom:8px}
+.sh p{margin:0}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 4px}
+.filters button{width:auto;margin:0;min-height:40px;padding:6px 16px;background:transparent;color:var(--ink);border:1px solid var(--line);font-weight:500}
+.filters button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.card .meta{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 12px;font-size:13.5px;margin:4px 0 2px}
+.card .meta dt{color:var(--mute)}
+.card .meta dd{margin:0}
+.card .links{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.card .links a{font-size:14px;font-weight:600;min-height:40px;display:inline-flex;align-items:center;padding:0 14px;border-radius:30px;border:1px solid var(--line);text-decoration:none}
+.card .links a.p{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.card{cursor:default}
+.card[hidden]{display:none}
+.svc{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:22px}
+.pkg{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px;display:flex;flex-direction:column;gap:10px}
+.pkg h3{font:400 26px/1.1 "Instrument Serif",Georgia,serif;margin:0}
+.pkg .pr{font:400 34px/1 "Instrument Serif",Georgia,serif;color:var(--accT)}
+.pkg .pr small{font:400 13px Inter,sans-serif;color:var(--mute);display:block;margin-top:6px}
+.pkg ul{margin:0;padding-left:18px;font-size:14.5px}
+.pkg li{margin-bottom:4px}
+.pkg .fit{font-size:13.5px;color:var(--mute);border-top:1px solid var(--line);padding-top:10px;margin-top:auto}
+.pkg.hot{border-color:var(--ink);box-shadow:inset 0 3px 0 var(--acc)}
+.sub{font:400 28px/1.1 "Instrument Serif",Georgia,serif;margin:40px 0 14px}
+.proc{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;counter-reset:p}
+.proc li{border-top:2px solid var(--ink);padding-top:12px;counter-increment:p}
+.proc li::before{content:"Step " counter(p);display:block;font-size:13px;color:var(--accT);font-weight:600;margin-bottom:4px}
+.proc b{display:block;font-weight:600;margin-bottom:4px}
+.proc span{font-size:14.5px;color:var(--mute)}
+.inds{display:flex;flex-wrap:wrap;gap:8px}
+.inds a{text-decoration:none;padding:8px 14px;border-radius:30px;border:1px solid var(--line);background:var(--card);font-size:14.5px;min-height:40px;display:inline-flex;align-items:center}
+.ab{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,64px)}
+.ab .steps{grid-template-columns:repeat(2,minmax(0,1fr))}
+.tl{list-style:none;margin:0;padding:0;border-left:2px solid var(--line)}
+.tl li{position:relative;padding:0 0 18px 20px}
+.tl li::before{content:"";position:absolute;left:-7px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--bg);border:2px solid var(--acc)}
+.tl time{display:block;font-size:13.5px;color:var(--accT);font-weight:600;white-space:nowrap}
+.tl b{display:block;font-weight:600}
+.tl span{font-size:14.5px;color:var(--mute)}
+.dut{margin:8px 0 4px;padding-left:18px;font-size:14.5px}
+.dut li{margin-bottom:4px}
+.tl .conf{display:block;font-size:13.5px;font-style:italic}
+.certs{margin:0;padding-left:20px;font-size:15px}
+.certs li{margin-bottom:4px}
+.sk{padding:6px 12px;border-radius:30px;border:1px solid var(--line);background:var(--card);font-size:14px}
+.kit p{font-size:14.5px;margin:0 0 12px}
+.kit b{display:block;font-weight:600;color:var(--ink);margin-bottom:2px}
+.eps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:24px 0 8px}
+.ep{border:1px solid #2c4a58;border-radius:16px;padding:20px;background:#0f2a37;display:flex;flex-direction:column;gap:8px}
+.ep small{color:#ff8a7e;font-weight:600;font-size:13px}
+.ep b{font:400 24px/1.12 "Instrument Serif",Georgia,serif}
+.ep p{margin:0;font-size:14px;color:#a3bac3}
+.ep a{margin-top:auto;font-size:14px;font-weight:600}
+.form{display:grid;gap:4px;background:#0f2a37;border:1px solid #2c4a58;border-radius:16px;padding:22px}
+.form label{font-size:14px;font-weight:500;margin-top:10px}
+.form input,.form select,.form textarea{font:16px Inter,sans-serif;padding:10px 12px;border:1px solid #2c4a58;border-radius:8px;background:#0b1f2a;color:#e8f1f4;width:100%;min-height:44px}
+.form button{background:#e8f1f4;color:#0b1f2a;border-color:#e8f1f4}
+.fstat{font-size:14px;color:#c3d4da;margin:10px 0 0;min-height:1.5em}
+.fstat b{color:#fff}
+.pin span b{font:600 13.5px Inter,sans-serif}
+.t-avail,.t-time{justify-content:flex-end}
+#contact .cta{align-items:start}
+.navcta{background:var(--acc)!important;color:#fff!important;font-weight:600}
+.hire{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+.hire h2{margin:0;max-width:24ch}
+.hire .kick{margin:0}
+@media(max-width:1100px){.bento{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-areas:"hero hero" "avail time" "map map" "m1 m2" "m3 yt"}.svc{grid-template-columns:repeat(2,minmax(0,1fr))}.eps{grid-template-columns:repeat(2,minmax(0,1fr))}.proc{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:760px){.ab,.sh{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.seg{display:flex;flex-wrap:nowrap}.seg button{flex:1;padding:8px 8px;font-size:13px}.bento{grid-template-columns:minmax(0,1fr);grid-template-areas:"hero" "avail" "m1" "m2" "m3" "time" "map" "yt"}.t-hero{min-height:0;padding-top:24px}.svc,.eps,.proc,.ab .steps{grid-template-columns:minmax(0,1fr)}.pin span b{font:600 13.5px Inter,sans-serif}
+.t-avail,.t-time{justify-content:flex-end}
+#contact .cta{align-items:start}
+.navcta{display:none!important}}
+@media (prefers-reduced-motion:reduce){.live{animation:none}a.tile{transition:none}}
+/* ===== v2: identity-first home, credibility, case-study template ===== */
+.wrap{max-width:1320px}
+.deep{--ok:#5ccf98}
+.pos{color:var(--ok)!important}.neg{color:var(--accT)!important}
+.skip{position:absolute;left:-999px;top:8px;background:#fff;color:#0b1f2a;padding:8px 14px;border-radius:8px;z-index:20}
+.skip:focus{left:12px}
+.hero2{position:relative;overflow:hidden;padding-top:clamp(40px,6vw,88px);padding-bottom:clamp(40px,6vw,80px)}
+.hero2 canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.hgrid{position:relative;display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,.8fr);gap:clamp(28px,5vw,80px);align-items:center}
+.hi{font:400 clamp(26px,2.4vw,34px)/1.1 "Instrument Serif",Georgia,serif;color:#ff8a7e;margin:26px 0 10px}
+.hero2 h1{font-size:clamp(40px,5vw,70px);max-width:17ch;line-height:1.02}
+.role{font-size:15px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:#a3bac3;margin:18px 0 0}
+.hero2 .lede{color:#c3d4da;font-size:18px;max-width:56ch}
+.avail{display:flex;align-items:center;gap:10px;font-size:15px;color:#e8f1f4;margin:6px 0 0}
+.soc{display:flex;gap:18px;flex-wrap:wrap;margin-top:22px}
+.soc a{display:inline-flex;align-items:center;gap:8px;font-size:14.5px;color:#c3d4da;text-decoration:none;min-height:40px}
+.soc a:hover{color:#fff}
+.soc svg{width:18px;height:18px;fill:currentColor}
+.me{margin:0;justify-self:end;width:100%;max-width:380px}
+.ph{position:relative;aspect-ratio:5/6;border-radius:22px;overflow:hidden;background:linear-gradient(160deg,#173544,#0f2a37);border:1px solid #2c4a58}
+.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .4s}
+.ph.has img{opacity:1}
+.ph .mono{position:absolute;inset:0;display:grid;place-items:center;font:400 120px/1 "Instrument Serif",Georgia,serif;color:#e8f1f4;letter-spacing:-.02em}
+.ph.has .mono{display:none}
+.me figcaption{margin:14px 0 0;font:400 14px/1.45 Inter,sans-serif;color:#a3bac3}
+.me figcaption b{display:block;color:#e8f1f4;font-weight:600;font-size:15px}
+.tl .dut li{padding:0}.tl .dut li::before{display:none}
+.tl .dut{list-style:disc}
+.hl-band{padding-block:0;border-bottom:1px solid var(--line)}
+.hl{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.hl li{padding:26px 22px 26px 0;border-right:1px solid var(--line);padding-left:22px}
+.hl li:first-child{padding-left:0}.hl li:last-child{border-right:0}
+.hl b{display:block;font:400 clamp(28px,2.6vw,38px)/1.05 "Instrument Serif",Georgia,serif;font-variant-numeric:tabular-nums}
+.hl span{font-size:14.5px;color:var(--mute)}
+.feat{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:28px}
+.fcard{display:flex;flex-direction:column;gap:12px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:clamp(20px,2.2vw,28px);transition:transform .25s,box-shadow .25s,border-color .25s}
+.fcard:hover{transform:translateY(-4px);border-color:var(--ink);box-shadow:0 18px 40px -26px rgba(11,31,42,.5)}
+.fcard .sec{display:flex;justify-content:space-between;gap:10px;font-size:13px;color:var(--mute)}
+.fcard .sec em{font-style:normal}
+.fcard .t{font:400 clamp(26px,2.2vw,32px)/1.08 "Instrument Serif",Georgia,serif;text-decoration:none}
+.fcard .t:hover{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
+.fcard .f{display:flex;flex-direction:column;gap:4px}
+.fcard .n{font:400 clamp(44px,4vw,58px)/.95 "Instrument Serif",Georgia,serif;font-variant-numeric:tabular-nums}
+.fcard .f p{font-size:14.5px;color:var(--mute);margin:0}
+.cmp{border-top:1px solid var(--line);padding-top:12px}
+.cmp .cap{font-size:12.5px;color:var(--mute);font-weight:600;letter-spacing:.03em;text-transform:uppercase;margin-bottom:8px}
+.br{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) auto;gap:10px;align-items:center;font-size:13.5px;margin-bottom:7px}
+.br .tr{height:10px;background:var(--paper);border-radius:6px;overflow:hidden}
+.br .tr b{display:block;height:100%;border-radius:6px;background:var(--q);transform-origin:left;animation:grow .9s cubic-bezier(.2,.7,.2,1) both}
+.br .tr b.pos{background:var(--ok)}.br .tr b.neg{background:var(--acc)}
+.br em{font-style:normal;font-weight:600;font-variant-numeric:tabular-nums;min-width:4.5em;text-align:right}
+.br em.q{color:var(--mute)}
+@keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.fcard .meta{display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 12px;font-size:14px;margin:2px 0 0}
+.fcard .meta dt{color:var(--mute)}.fcard .meta dd{margin:0}
+.fcard .links,.item .links{display:flex;gap:8px;flex-wrap:wrap;margin-top:auto;padding-top:8px}
+.fcard .links a,.item .links a{font-size:14px;font-weight:600;min-height:40px;display:inline-flex;align-items:center;padding:0 14px;border-radius:30px;border:1px solid var(--line);text-decoration:none;white-space:nowrap}
+.fcard .links a.p,.item .links a.p{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.fcard .links a:hover,.item .links a:hover{border-color:var(--ink)}
+.disc{border-left:2px solid var(--acc);padding-left:14px;margin-top:22px}
+.lib{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:24px;margin-top:22px;align-items:start}
+.fbar{display:flex;flex-wrap:wrap;gap:10px;align-items:end}
+.fbar label{display:grid;gap:4px;font-size:13px;font-weight:600;color:var(--mute);flex:1 1 150px}
+.fbar select{min-height:42px}
+.fbar .reset{width:auto;margin:0;min-height:42px;background:transparent;color:var(--ink)}
+.list{display:grid;gap:10px;margin-top:6px}
+.item{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;transition:border-color .2s,transform .2s}
+.item:hover{border-color:var(--ink);transform:translateX(3px)}
+.item[hidden]{display:none}
+.item small{font-size:12.5px;color:var(--mute)}
+.item .t{display:block;font:400 24px/1.15 "Instrument Serif",Georgia,serif;text-decoration:none;margin:2px 0 4px}
+.item p{margin:0;font-size:14px;color:var(--mute)}
+.item p b{font-weight:700;font-variant-numeric:tabular-nums;margin-right:4px}
+.item .links{margin:0;padding:0;flex-direction:column;align-items:stretch}
+.tags{display:flex;flex-wrap:wrap;gap:5px;margin-top:8px}
+.tags span{font-size:12px;padding:2px 9px;border-radius:20px;border:1px solid var(--line);color:var(--mute)}
+.mapcard{position:sticky;top:84px;border-radius:16px;min-height:420px;overflow:hidden;background:#0b1f2a;border:1px solid #1c3a48}
+.mapcard .pins{position:absolute;inset:20px 20px 44px;min-height:0;height:auto}
+.mapcard .cap{position:absolute;left:18px;bottom:12px;margin:0;font-size:13px;color:#a3bac3}
+.caps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:24px}
+.caps div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;display:flex;flex-direction:column;gap:6px;transition:border-color .2s}
+.caps div:hover{border-color:var(--ink)}
+.caps h3{font:400 24px/1.12 "Instrument Serif",Georgia,serif;margin:0}
+.caps p{font-size:14.5px;color:var(--mute);margin:0}
+.caps span{margin-top:auto;padding-top:6px;font-size:13px;font-weight:600;color:var(--accT)}
+.sector .lbl{font-size:12.5px;padding:2px 10px;border:1px solid #2c4a58;border-radius:20px;color:#c3d4da}
+.phead .kick{margin-top:22px}
+.depthbar{padding-block:14px;border-bottom:1px solid var(--line);position:sticky;top:62px;z-index:4;background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+.dbar{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+.seg2{background:var(--paper);border-color:var(--line)}
+.seg2 button{color:var(--mute)}
+.seg2 button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.exec{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(18px,2.5vw,36px)}
+.exec>div{border-top:2px solid var(--ink);padding-top:14px}
+.exec h3{font:400 26px/1.1 "Instrument Serif",Georgia,serif;margin:0 0 10px}
+.exec p,.exec li{font-size:15.5px}
+.exec ul{padding-left:18px;margin:0}
+.exec li{margin-bottom:8px}
+body[data-depth=exec] .tech{display:none}
+.limits{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:start}
+.limits h3{font:400 28px/1.1 "Instrument Serif",Georgia,serif;margin:0 0 10px}
+.limits ul{padding-left:20px;margin:0}.limits li{margin-bottom:7px}
+.limits .why{margin:0;font-size:15px}
+.demotag{display:inline-block;font-size:13px;font-weight:600;color:var(--accT);border:1px solid color-mix(in srgb,var(--acc) 45%,transparent);border-radius:20px;padding:4px 12px;margin:0 0 10px}
+body[data-aud=hire] [data-o=services]{display:none}
+body[data-aud=hire] details[data-for=proj],body[data-aud=proj] details[data-for=hire]{display:none}
+body[data-aud=proj] [data-o=hero]{order:0}
+body[data-aud=proj] [data-o=highlights]{order:1}
+body[data-aud=proj] [data-o=services]{order:2}
+body[data-aud=proj] [data-o=work]{order:3}
+body[data-aud=proj] [data-o=library]{order:4}
+body[data-aud=proj] [data-o=about]{order:5}
+body[data-aud=proj] [data-o=experience]{order:6}
+body[data-aud=proj] [data-o=skills]{order:7}
+body[data-aud=proj] [data-o=faq]{order:8}
+body[data-aud=proj] [data-o=contact]{order:9}
+.fine #clock-line{font-variant-numeric:tabular-nums}
+@media (prefers-reduced-motion:reduce){.fcard,.item,.caps div{transition:none}.fcard:hover,.item:hover{transform:none}.br .tr b{animation:none}}
+@media(max-width:1100px){.feat{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.exec{grid-template-columns:repeat(2,minmax(0,1fr))}.caps{grid-template-columns:repeat(2,minmax(0,1fr))}.lib{grid-template-columns:minmax(0,1fr)}.mapcard{position:relative;top:0;min-height:340px}}
+@media(max-width:860px){.hgrid{grid-template-columns:minmax(0,1fr)}.me{justify-self:start;max-width:200px}.me figcaption{display:none}.hl{grid-template-columns:repeat(2,minmax(0,1fr))}.hl li:nth-child(2){border-right:0}.hl li:nth-child(3){padding-left:0}.hl li{border-bottom:1px solid var(--line)}.limits{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:700px){.feat,.exec,.caps{grid-template-columns:minmax(0,1fr)}.item{grid-template-columns:minmax(0,1fr)}.item .links{flex-direction:row}.depthbar{top:56px}.dbar span{display:none}.hl{grid-template-columns:minmax(0,1fr)}.hl li{border-right:0;padding-left:0}.br{grid-template-columns:minmax(0,1fr) auto}.br .tr{grid-column:1/-1;order:3}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top deep">
+  <a class="brand" href="#work"><b></b><span class="cfg-name">Shivam Joshi</span></a>
+  <nav class="nav" id="nav" aria-label="Main"></nav>
+</header>
+
+<!-- ============ HOME ============ -->
+<main id="main">
+<section class="view" id="work">
+ <div class="home" id="home">
+
+  <div class="band deep hero2" data-o="hero"><canvas id="topo" aria-hidden="true"></canvas><div class="wrap hgrid">
+    <div class="hin">
+      <div class="seg" role="group" aria-label="What brings you here">
+        <button type="button" id="aud-hire" aria-pressed="true">I'm hiring</button>
+        <button type="button" id="aud-proj" aria-pressed="false">I need analytics support</button>
+      </div>
+      <p class="hi">Hi, I'm <span class="cfg-name">Shivam Joshi</span>.</p>
+      <h1 id="h-title">I help businesses understand what's happening, why it's happening, and what to do next.</h1>
+      <p class="role">Data Analyst &amp; Data Scientist · <span class="cfg-city">Toronto</span></p>
+      <p class="lede" id="h-lede"></p>
+      <p class="avail"><span class="live" aria-hidden="true"></span><span id="avail-text"></span></p>
+      <div class="kick">
+        <a class="btn solid" id="h-cta" href="#featured">Explore my work</a>
+        <a class="btn cfg-cv" id="h-cv" href="resume.pdf" download>Download résumé</a>
+      </div>
+      <div class="soc">
+        <a class="cfg-li-icon" href="#" aria-label="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.2c0-1.3 0-2.9-1.8-2.9s-2 1.4-2 2.8V21h-4z"/></svg>LinkedIn</a>
+        <a class="cfg-gh-icon" href="#" aria-label="GitHub"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.6 22.4c.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0c2.2-1.5 3.2-1.2 3.2-1.2.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A11.5 11.5 0 0 0 12 .5z"/></svg>GitHub</a>
+        <a class="cfg-mail-icon" href="#" aria-label="Email"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v14H3zm2 2v.4l7 4.6 7-4.6V7zm14 2.8-7 4.6-7-4.6V17h14z"/></svg>Email</a>
+      </div>
+    </div>
+    <figure class="me">
+      <div class="ph"><img id="photo" alt="Portrait of Shivam Joshi" width="520" height="620"><span class="mono" aria-hidden="true">SJ</span></div>
+      <figcaption><b>Shivam Joshi</b><span>Master's in Analytics, Northeastern University · nearly 3 years as a data scientist</span></figcaption>
+    </figure>
+  </div></div>
+
+  <div class="band hl-band" id="highlights" data-o="highlights"><div class="wrap">
+    <ul class="hl">
+      <li><b>2 yrs 8 mos</b><span>as a data scientist at an IT consulting firm, promoted within a year</span></li>
+      <li><b>Master's</b><span>in Analytics, Northeastern University, Toronto (2026)</span></li>
+      <li><b>6 projects</b><span>built end to end, each with code, tests, results and a decision memo</span></li>
+      <li><b>Daily tools</b><span>Python, SQL, Power BI, dbt, scikit-learn, Git</span></li>
+    </ul>
+  </div></div>
+
+  <div class="band paper" id="services" data-o="services"><div class="wrap">
+    <div class="sh"><h2>How I can help your team</h2><p class="mute">Fixed scope, so you know the deliverable, timeline and price before we start. Every engagement ends with documentation and a handover your team can run without me.</p></div>
+    <div class="svc" id="svc"></div>
+    <p class="note">Starting prices in Canadian dollars, confirmed after a free 20-minute call.</p>
+    <h3 class="sub">How a project runs</h3>
+    <ol class="proc">
+      <li><b>Short call</b><span>20 minutes, free. We name the decision, the data and what a good result looks like.</span></li>
+      <li><b>Data access and plan</b><span>Week 1. I work inside your systems under an NDA and send a written plan with milestones.</span></li>
+      <li><b>Build in two-week cycles</b><span>You see working results every two weeks, so you can change direction early.</span></li>
+      <li><b>Handover</b><span>Documentation, a recorded walkthrough and 30 days of support.</span></li>
+    </ol>
+  </div></div>
+
+  <div class="band" id="featured" data-o="work"><div class="wrap">
+    <div class="sh"><h2>Featured projects</h2><p class="mute">Three business problems, worked from raw data to a recommendation. Each one has the code on GitHub and a demo you can use in your browser.</p></div>
+    <div class="feat" id="feat"></div>
+    <p class="note disc"><b>About these projects:</b> all six are independent portfolio projects built on synthetic (made-up) data, shaped on public Canadian sources. Dollar figures are projections from that data, not results from a real company. My professional client work is confidential and is described under Experience.</p>
+  </div></div>
+
+  <div class="band paper" id="projects" data-o="library"><div class="wrap">
+    <div class="sh"><h2>All projects</h2><p class="mute">Filter by industry, kind of work or tool. Every project follows the same outline: the problem, my role, the approach, the results, what I'd recommend, and the limits.</p></div>
+    <div class="lib">
+      <div>
+        <div class="fbar" role="group" aria-label="Filter projects">
+          <label>Industry<select id="flt-ind"></select></label>
+          <label>Kind of work<select id="flt-disc"></select></label>
+          <label>Tool<select id="flt-tool"></select></label>
+          <button type="button" class="reset" id="flt-reset">Reset</button>
+        </div>
+        <p class="small mute" id="flt-count" aria-live="polite"></p>
+        <div class="list" id="cards"></div>
+      </div>
+      <aside class="mapcard deep"><div class="pins" id="pins"></div><p class="cap">Where each scenario is set</p></aside>
+    </div>
+  </div></div>
+
+  <div class="band" id="experience" data-o="experience"><div class="wrap ab">
+    <div>
+      <h2>Experience</h2>
+      <ol class="tl">
+        <li><time>Jul to Sep 2025</time><b>Volunteer Staff, Climate Resilient Communities</b><span>Internship · Toronto, remote</span></li>
+        <li><time>Dec 2022 to Aug 2024</time><b>Data Scientist, Infocorptus Solutions</b><span>Full-time · India · IT consulting firm of 7 to 8 people, reporting to the Managing Director</span>
+          <ul class="dut">
+            <li>Delivered data science and machine learning projects for the firm's clients, from planning and data preparation through modelling, evaluation and deployment.</li>
+            <li>Built and tuned models with scikit-learn, XGBoost, LightGBM, TensorFlow and Keras, and applied large language models to client use cases.</li>
+            <li>Deployed models as Flask APIs in Docker containers, with GitHub and CI/CD.</li>
+            <li>Prepared data with pandas, SQL and Apache Spark, and presented findings in Power BI, Tableau and Plotly.</li>
+          </ul>
+          <span class="conf">Client work is covered by a confidentiality agreement, so I don't share client names, data or results.</span></li>
+        <li><time>Jan 2022 to Nov 2022</time><b>Junior Data Scientist, Infocorptus Solutions</b><span>Full-time · India · promoted to Data Scientist in December 2022</span></li>
+      </ol>
+    </div>
+    <div>
+      <h2>Education</h2>
+      <ol class="tl">
+        <li><time>Sep 2024 to Apr 2026</time><b>Master's in Analytics, Northeastern University</b><span>Toronto · business intelligence, machine learning and statistical modelling with Python, R, SQL and Tableau</span></li>
+        <li><time>2018 to 2022</time><b>Bachelor of Engineering, Information Technology</b><span>Apollo Institute of Engineering and Technology, India</span></li>
+      </ol>
+      <h3 class="sub">Certifications</h3>
+      <ul class="certs">
+        <li>Power BI · Simplilearn · 2021</li>
+        <li>Data Science with Python · Simplilearn · 2021</li>
+        <li>Introduction to Data Science · Simplilearn · 2021</li>
+        <li>Getting Started with Machine Learning Algorithms · Simplilearn · 2021</li>
+        <li>Introduction to Data Analytics · Simplilearn · 2021</li>
+      </ul>
+    </div>
+  </div></div>
+
+  <div class="band paper" id="skills" data-o="skills"><div class="wrap">
+    <div class="sh"><h2>What I can do</h2><p class="mute">Grouped by the job to be done, not by buzzword. The projects above show each of these in working code.</p></div>
+    <div class="caps">
+      <div><h3>Turn data into reports people use</h3><p>SQL, Power BI (DAX, data modelling), Tableau, Excel. One clear definition for every metric, so a number means the same thing on every page.</p><span>See: Consulting BI</span></div>
+      <div><h3>Build data people can trust</h3><p>dbt, DuckDB, Python pipelines, Apache Spark. Tests on every join and reconciliation checks, so bad data stops before it reaches a report.</p><span>See: Consulting BI, Telecom</span></div>
+      <div><h3>Answer "did it work?" properly</h3><p>A/B testing, confidence intervals, multiple-testing corrections, simulation. Statistics that hold up when someone asks a hard question.</p><span>See: Telecom, Emergency department</span></div>
+      <div><h3>Predict and rank risk</h3><p>scikit-learn, XGBoost, LightGBM, logistic regression, anomaly detection. Models judged in dollars and decisions, not only accuracy.</p><span>See: Fraud, Security, Mining</span></div>
+      <div><h3>Put models into use</h3><p>FastAPI, Flask, Docker, Git, CI/CD, pytest. A model is only useful once another system can call it and someone can maintain it.</p><span>See: Fraud</span></div>
+      <div><h3>Explain it to decision makers</h3><p>One-page decision memos, plain-language findings and recommendations with the risks stated up front.</p><span>See: every project's memo</span></div>
+    </div>
+  </div></div>
+
+  <div class="band" id="about" data-o="about"><div class="wrap ab">
+    <div>
+      <h2>About me</h2>
+      <p>I got into data during my engineering degree in India, when I realised I enjoyed the "why" behind numbers more than writing software for its own sake. I took my first courses in Python, machine learning and Power BI in 2021, and joined Infocorptus Solutions as a Junior Data Scientist in January 2022.</p>
+      <p>It was a small firm, so I worked on everything: cleaning messy client data, building and tuning models, deploying them as APIs, and explaining results to the Managing Director and clients. I was promoted to Data Scientist within a year.</p>
+      <p>In 2024 I moved to Toronto for a Master's in Analytics at Northeastern University, to go deeper on statistics, business intelligence and the business side of analytics. Since then I've built the six projects on this site to show how I work on problems Canadian companies actually face.</p>
+    </div>
+    <div>
+      <h3 class="sub" style="margin-top:6px">How I work</h3>
+      <div class="steps">
+        <div><b>Start with the decision</b><p>What will someone do differently with the answer, and what does a wrong answer cost?</p></div>
+        <div><b>Check the data first</b><p>Duplicates, gaps and odd values get found and fixed before any analysis.</p></div>
+        <div><b>Use the simplest method that works</b><p>And test it on data it hasn't seen.</p></div>
+        <div><b>Say what I'm not sure about</b><p>Every recommendation comes with its assumptions and risks.</p></div>
+      </div>
+    </div>
+  </div></div>
+
+  <div class="band paper" id="faq" data-o="faq"><div class="wrap ab">
+    <div><h2>Questions</h2><p class="mute">The ones people ask most.</p></div>
+    <div id="faqs"></div>
+  </div></div>
+
+  <div class="band deep" id="contact" data-o="contact"><div class="wrap cta">
+    <div>
+      <h2 id="c-title">Let's talk about the role</h2>
+      <p style="color:#c3d4da;margin:-4px 0 22px">Tell me what you're working on. I reply within one business day.</p>
+      <div class="contact">
+        <div><span>Email</span><a class="cfg-email" href="mailto:you@example.com">you@example.com</a></div>
+        <div><span>LinkedIn</span><a class="cfg-li" href="https://linkedin.com/">linkedin.com/in/yourname</a></div>
+        <div><span>GitHub</span><a class="cfg-gh" href="https://github.com/">github.com/yourname</a></div>
+        <div><span>Résumé</span><a class="cfg-cv" href="resume.pdf" download>Download (PDF)</a></div>
+        <div><span>Based in</span><b style="font-weight:400"><span class="cfg-city" style="color:inherit">Toronto</span>, Ontario</b></div>
+      </div>
+    </div>
+    <form class="form" id="cform" novalidate>
+      <label for="f-name">Your name</label><input id="f-name" autocomplete="name" required>
+      <label for="f-mail">Your email</label><input id="f-mail" type="email" autocomplete="email" required>
+      <label for="f-why">I'm reaching out about</label>
+      <select id="f-why"><option>A full-time role</option><option>A freelance project</option><option>A contract role</option><option>Something else</option></select>
+      <div id="f-proj"><label for="f-bud">Budget</label><select id="f-bud"><option>Not sure yet</option><option>Under $10,000</option><option>$10,000 to $30,000</option><option>Over $30,000</option></select></div>
+      <label for="f-msg">Message</label><textarea id="f-msg" rows="4" required></textarea>
+      <button type="submit">Prepare my message</button>
+      <p class="fstat" id="f-stat" aria-live="polite"></p>
+    </form>
+  </div>
+  <div class="wrap fine"><span><span class="cfg-name">Shivam Joshi</span> · Data analyst and data scientist · <span id="clock-line">Toronto</span></span><span>Last updated December 2026</span></div>
+  </div>
+
+ </div>
+</section>
+
+<!-- ============ 1 BANKING ============ -->
+<section class="view" id="banking-fraud">
+  <div class="band deep"><div class="wrap phead">
+    <div>
+      <div class="sector">Banking · Card fraud <span class="lbl">Portfolio project · synthetic data</span></div>
+      <h1>Ranking fraud alerts by dollars at risk: 28% more value, with fewer alerts</h1>
+      <p class="lede">A bank's fraud rules flag too many good customers and still miss fraud. I built a model that decides which transactions to review based on how much money is actually at risk, and set the alert line using the bank's own costs.</p>
+      <div class="chips"><span>Python</span><span>pandas</span><span>scikit-learn</span><span>FastAPI</span><span>pytest</span><span>Docker</span></div>
+      <div class="kick"><a class="btn solid" href="https://github.com/Shivam3090/Card_Fraud_Cost_Model">Code on GitHub</a><a class="btn" href="https://github.com/Shivam3090/Card_Fraud_Cost_Model/blob/main/README.md">Read the write-up</a></div>
+    </div>
+    <div class="kpis"><div class="kpi"><div class="n pos">+28%</div><div class="l">net value vs the rules engine ($33,046 vs $25,880)</div></div><div class="kpi"><div class="n pos">131</div><div class="l">alerts, vs 152 from the rules</div></div><div class="kpi"><div class="n pos">75.0%</div><div class="l">of fraud dollars stopped, vs 61.8%</div></div><div class="kpi"><div class="n ">0.938</div><div class="l">ROC AUC on unseen data, vs 0.604</div></div></div>
+  </div></div>
+  <div class="band depthbar"><div class="wrap dbar"><div class="seg seg2" role="group" aria-label="How much detail"><button type="button" data-depth="exec" aria-pressed="true">Executive view</button><button type="button" data-depth="tech" aria-pressed="false">Technical view</button></div><span class="small mute">Executive view: the problem, results and recommendation. Technical view adds the method, tests and interview notes.</span></div></div>
+  <div class="band"><div class="wrap exec">
+    <div><h3>The problem</h3><p>The rules engine raised 152 alerts on 18,000 test transactions and stopped only 61.8% of fraud dollars. Every alert costs analyst time and annoys a customer, so more alerts is not the answer.</p></div>
+    <div><h3>My role</h3><p>I built it end to end: synthetic data, features, the model, the cost-based alert threshold, reason codes, an API that returns a decision, tests and a Docker image.</p></div>
+    <div><h3>What I found</h3><ul><li>A better model alone isn't enough. Ranked by fraud probability, it needed 253 alerts to stop 75.5% of fraud dollars.</li><li>Ranked by expected loss (probability × amount), it stops 75.0% with 131 alerts: 48% fewer alerts for the same protection.</li><li>That's $33,046 of net value on the test set against $25,880 for the rules, after review and customer-friction costs.</li></ul></div>
+    <div><h3>What I'd recommend</h3><p>Rank alerts by expected loss, with the line at $42, chosen on validation data, not the test set. Decline only the riskiest band automatically, confirm the middle band with the customer, and send the rest to analysts.</p></div>
+  </div></div>
+
+  <div class="band paper"><div class="wrap">
+    <div class="sh"><h2>Built in Python: results from the repository</h2><p class="mute">I built this project end to end in Python: data generator, time-based train, validation and test split, logistic regression, cost-based thresholds chosen on validation, reason codes, a FastAPI service with 5 tests, and Docker.</p></div>
+    <div class="scroll"><table>
+      <thead><tr><th>Approach (18,000 test transactions)</th><th class="r">Alerts</th><th class="r">Fraud $ stopped</th><th class="r">Net value</th></tr></thead>
+      <tbody>
+        <tr><td>Rules engine</td><td class="r">152</td><td class="r">61.8%</td><td class="r">$25,880</td></tr>
+        <tr><td>Model, ranked by probability</td><td class="r">253</td><td class="r">75.5%</td><td class="r">$30,757</td></tr>
+        <tr><td><b>Model, ranked by expected loss</b></td><td class="r"><b>131</b></td><td class="r"><b>75.0%</b></td><td class="r"><b>$33,046</b></td></tr>
+      </tbody>
+    </table></div>
+    <p class="note">Ranking by expected loss stops the same share of fraud dollars with 48% fewer alerts. ROC AUC 0.938 against 0.604 for the rules. The live demo below is a browser version of the same method, so its numbers differ slightly from the repository's.</p>
+  </div></div>
+
+  <div class="band"><div class="wrap">
+    <h2>Live demo: set the alert line in dollars, see the money</h2>
+    <p class="demotag">Interactive demo · runs in your browser on its own synthetic data, so the numbers differ from the repository results above.</p>
+    <p class="mute small">A logistic scorecard trains on 42,000 synthetic card transactions when the page loads and is tested on 18,000 it has never seen. Alerts are ranked by expected loss: fraud probability times transaction amount.</p>
+    <div class="demo">
+      <div class="panel ctl">
+        <label for="fr-th">Alert when expected loss exceeds <output id="fr-tho"></output></label>
+        <input type="range" id="fr-th" min="4" max="300" step="2" value="40">
+        <label for="fr-rc">Analyst review cost per alert</label>
+        <div class="in"><span>$</span><input type="number" id="fr-rc" value="9" min="0" step="1"></div>
+        <label for="fr-fc">Customer friction per false alert</label>
+        <div class="in"><span>$</span><input type="number" id="fr-fc" value="15" min="0" step="1"></div>
+        <button id="fr-opt">Use the value-maximizing threshold</button>
+        <div class="cm" id="fr-cm"></div>
+      </div>
+      <div>
+        <div class="kpis" id="fr-k"></div>
+        <figure><figcaption>Annual net value of the fraud program by threshold<span>Fraud dollars stopped, minus review and friction costs, scaled to 100,000 transactions a day. Dashed line: the current rules engine.</span></figcaption><div class="fig" id="fr-fig"></div></figure>
+      </div>
+    </div>
+
+    <h2 style="margin-top:40px">Score one transaction, with reason codes</h2>
+    <div class="demo">
+      <div class="panel ctl" id="fr-form">
+        <label for="tx-amt">Amount</label><div class="in"><span>$</span><input type="number" id="tx-amt" value="640" min="1"></div>
+        <label for="tx-dist">Distance from home</label><div class="in"><input type="number" id="tx-dist" value="420" min="0"><span>km</span></div>
+        <label for="tx-vel">Transactions in the last hour</label><input type="number" id="tx-vel" value="3" min="0" max="30">
+        <label for="tx-mcc">Merchant type</label>
+        <select id="tx-mcc"><option value="0.08">Grocery</option><option value="0.3">Restaurant</option><option value="0.5">Travel</option><option value="0.75" selected>Electronics online</option><option value="0.92">Gift cards</option></select>
+        <label class="ck"><input type="checkbox" id="tx-cnp" checked>Card not present</label>
+        <label class="ck"><input type="checkbox" id="tx-nd" checked>New device</label>
+        <label class="ck"><input type="checkbox" id="tx-ng">Between midnight and 5 am</label>
+      </div>
+      <div>
+        <div class="kpis" id="tx-k"></div>
+        <figcaption>What pushed this score up or down<span>Each feature's contribution to the log-odds, the basis of the reason codes sent to the fraud analyst.</span></figcaption>
+        <div class="rows" id="tx-rows"></div>
+      </div>
+    </div>
+  </div></div>
+
+  <div class="band paper tech"><div class="wrap story">
+    <div>
+      <h3>How I approached it</h3>
+      <ul><li>Split the data by time (56% train, 14% validation, 30% test), never randomly, so the model is tested on the future.</li><li>Logistic regression on scaled features: amount (log), distance from home, transactions in the last hour, merchant risk, card-not-present, new device, overnight.</li><li>Net value = fraud dollars stopped − $9 per alert reviewed − $15 per false alert. The threshold that maximises it on validation is then applied once to test.</li><li>Reason codes from each feature's contribution to the score, so an analyst sees why a transaction was flagged.</li></ul>
+      <h3>Data and testing</h3>
+      <ul><li>60,000 synthetic transactions with a 0.9% fraud rate; 18,000 in the test set, 158 of them fraud.</li><li>5 pytest tests on the API: valid input, rejected input, decision tiers.</li><li>Docker image trains the model at build time and serves it with FastAPI.</li></ul>
+    </div>
+    <div>
+      <h3>Pipeline</h3>
+      <div class="flow"><div class="st"><i></i><div><b>Transactions</b><span>Synthetic card data, time-ordered</span></div></div><div class="st"><i></i><div><b>Features</b><span>Log amount, distance, velocity, merchant risk, device</span></div></div><div class="st hot"><i></i><div><b>Model</b><span>Logistic regression, thresholds from validation</span></div></div><div class="st"><i></i><div><b>API</b><span>FastAPI returns score, expected loss, decision, reasons</span></div></div><div class="st"><i></i><div><b>Tests and Docker</b><span>pytest, container on port 8000</span></div></div></div>
+      <h3>Interview notes</h3>
+      <details><summary>Why not optimise for accuracy?</summary><p>With under 1% fraud, flagging nothing is 99% accurate. The bank's costs aren't equal: a missed $600 fraud costs far more than a $9 review, so the threshold should come from costs.</p></details><details><summary>Your model had a higher AUC but needed more alerts. Why?</summary><p>AUC ranks cases as if they were all the same size. Losses are in dollars, so ranking by probability × amount lines the model up with what the bank loses.</p></details><details><summary>How did you avoid leakage?</summary><p>A time-based split, features that exist at the moment of the transaction, and thresholds tuned on validation, never on test.</p></details>
+    </div>
+  </div></div>
+  <div class="band"><div class="wrap limits">
+    <div><h3>Limits and assumptions</h3><ul><li>Synthetic data, with more fraud (0.9%) than real card portfolios (around 0.1%) so there are enough cases to learn from.</li><li>Review and friction costs ($9 and $15) are assumptions; the threshold should be recalculated with the bank's real costs.</li><li>Real fraud labels arrive weeks later (chargebacks). Production would need to handle that delay and monitor drift.</li></ul></div>
+    <div class="why"><b>Repository vs live demo.</b> The results at the top come from the Python code on GitHub. The live demo above re-creates the idea in your browser with its own smaller synthetic data, so its numbers are different. Use the demo to explore; quote the repository.</div>
+  </div></div>
+</section>
+
+<!-- ============ 2 HEALTHCARE ============ -->
+<section class="view" id="ed-flow">
+  <div class="band deep"><div class="wrap phead">
+    <div>
+      <div class="sector">Healthcare · Emergency department <span class="lbl">Portfolio project · synthetic data</span></div>
+      <h1>Same doctors, better hours: re-timed shifts nearly match a $642,000 new hire</h1>
+      <p class="lede">An Ontario community hospital asked for a fourth physician to cut emergency waits. I simulated the department to test whether moving the existing shifts could do the same job for free.</p>
+      <div class="chips"><span>Python</span><span>SimPy</span><span>NumPy</span><span>pandas</span><span>SciPy</span><span>pytest</span></div>
+      <div class="kick"><a class="btn solid" href="https://github.com/Shivam3090/ED_Flow_Simulation">Code on GitHub</a><a class="btn" href="https://github.com/Shivam3090/ED_Flow_Simulation/blob/main/docs/decision_memo.md">Decision memo</a></div>
+    </div>
+    <div class="kpis"><div class="kpi"><div class="n pos">1.63 h → 0.78 h</div><div class="l">90th-percentile wait to see a physician</div></div><div class="kpi"><div class="n pos">17.4% → 8.3%</div><div class="l">patients who left without being seen</div></div><div class="kpi"><div class="n pos">$0</div><div class="l">extra cost, vs $642,400 a year for a new hire</div></div><div class="kpi"><div class="n ">+2 min</div><div class="l">behind the new hire on the 90th-percentile wait</div></div></div>
+  </div></div>
+  <div class="band depthbar"><div class="wrap dbar"><div class="seg seg2" role="group" aria-label="How much detail"><button type="button" data-depth="exec" aria-pressed="true">Executive view</button><button type="button" data-depth="tech" aria-pressed="false">Technical view</button></div><span class="small mute">Executive view: the problem, results and recommendation. Technical view adds the method, tests and interview notes.</span></div></div>
+  <div class="band"><div class="wrap exec">
+    <div><h3>The problem</h3><p>Patients arrive mostly between 10 am and 8 pm, but the department staffs 3 physicians every hour of the day. Waits peak in the afternoon and 17% of patients leave without being seen.</p></div>
+    <div><h3>My role</h3><p>I built the discrete-event simulation, the search that moves shift start times, and the fair comparison between options, then wrote the decision memo.</p></div>
+    <div><h3>What I found</h3><ul><li>Adding a physician from noon to 8 pm cuts the 90th-percentile wait to 0.75 h, at $642,400 a year.</li><li>Moving one overnight physician into the day, with the same 72 hours, gets to 0.78 h at no cost.</li><li>Patients arriving after midnight wait a little longer: about 9 minutes on average instead of 3.</li></ul></div>
+    <div><h3>What I'd recommend</h3><p>Don't fund a fourth physician yet. Pilot the re-timed schedule for 8 weeks, keep at least 2 physicians on duty overnight, and track waits against Ontario's targets.</p></div>
+  </div></div>
+
+  <div class="band paper"><div class="wrap">
+    <div class="sh"><h2>Built with Python and SimPy: results from the repository</h2><p class="mute">A discrete-event simulation of the department (triage, CTAS priority, tests, reassessment, patients who leave without being seen), a local search that moves shift start times, and a fair comparison: every schedule sees the same simulated patients, and the winner is re-tested on 20 fresh months it was not tuned on. 6 tests.</p></div>
+    <div class="scroll"><table>
+      <thead><tr><th>Schedule</th><th class="r">90th percentile time to physician</th><th class="r">Left without being seen</th><th class="r">Extra cost a year</th></tr></thead>
+      <tbody>
+        <tr><td>Current: 3 physicians every hour (72 h)</td><td class="r">1.63 h</td><td class="r">17.4%</td><td class="r">$0</td></tr>
+        <tr><td>Add a physician, noon to 8 pm (80 h)</td><td class="r">0.75 h</td><td class="r">8.0%</td><td class="r">$642,400</td></tr>
+        <tr><td><b>Same 9 shifts, re-timed (72 h)</b></td><td class="r"><b>0.78 h</b></td><td class="r"><b>8.3%</b></td><td class="r"><b>$0</b></td></tr>
+      </tbody>
+    </table></div>
+    <p class="note">Patients arrive mostly between 10 am and 8 pm, but the department staffed 3 physicians every hour. Moving one overnight physician into the day (never fewer than 2 on duty) gets within about 2 minutes of the new hire on the 90th percentile wait, at no cost. The live demo below is a browser version with its own settings, so its numbers differ from the repository's.</p>
+  </div></div>
+
+  <div class="band"><div class="wrap">
+    <h2>Live demo: schedule the department, watch the queue</h2>
+    <p class="demotag">Interactive demo · runs in your browser on its own synthetic data, so the numbers differ from the repository results above.</p>
+    <p class="mute small">A discrete-event simulation of 28 days of arrivals runs every time you change a control. Patients who wait longer than their patience leave without being seen.</p>
+    <div class="demo">
+      <div class="panel ctl">
+        <label for="ed-d">Day physicians, 08:00–16:00 <output id="ed-do"></output></label><input type="range" id="ed-d" min="1" max="7" step="1" value="4">
+        <label for="ed-e">Evening physicians, 16:00–24:00 <output id="ed-eo"></output></label><input type="range" id="ed-e" min="1" max="7" step="1" value="3">
+        <label for="ed-n">Night physicians, 00:00–08:00 <output id="ed-no"></output></label><input type="range" id="ed-n" min="1" max="4" step="1" value="2">
+        <label for="ed-f">Flex physicians, 8-hour shift <output id="ed-fo"></output></label><input type="range" id="ed-f" min="0" max="3" step="1" value="0">
+        <label for="ed-fs">Flex shift starts at <output id="ed-fso"></output></label><input type="range" id="ed-fs" min="9" max="16" step="1" value="12">
+        <label for="ed-v">Patients per day <output id="ed-vo"></output></label><input type="range" id="ed-v" min="120" max="210" step="5" value="170">
+        <label for="ed-s">Average assessment time <output id="ed-so"></output></label><input type="range" id="ed-s" min="16" max="32" step="1" value="24">
+        <div class="btns"><button class="ghost" id="ed-base">Current schedule</button><button id="ed-optb">Optimize same hours</button></div>
+        <p class="small mute" id="ed-hrs" style="margin-top:10px"></p>
+      </div>
+      <div>
+        <div class="kpis" id="ed-k"></div>
+        <figure><figcaption>Arrivals against physician capacity, by hour<span>Bars: average patients arriving. Line: patients per hour the scheduled physicians can assess.</span></figcaption><div class="fig s" id="ed-fig1"></div></figure>
+        <figure><figcaption>Average wait to physician by hour of arrival<span>Red: this schedule. Grey dashed: the current schedule.</span></figcaption><div class="fig s" id="ed-fig2"></div></figure>
+      </div>
+    </div>
+  </div></div>
+
+  <div class="band paper tech"><div class="wrap story">
+    <div>
+      <h3>How I approached it</h3>
+      <ul><li>Patients arrive by hour of day and by triage level (CTAS 1 to 5), go through triage, wait by priority, see a physician, get tests if needed and are reassessed.</li><li>Low-acuity patients may leave if the wait runs long.</li><li>A local search moves each 8-hour shift earlier or later and keeps changes that cut total waiting, with at least 2 physicians always on duty.</li><li>Every schedule sees exactly the same simulated patients (common random numbers), so differences come from the schedule.</li></ul>
+      <h3>Data and testing</h3>
+      <ul><li>The search uses one set of random seeds; the final comparison runs on 20 fresh simulated months it wasn't tuned on.</li><li>Results reported with 95% confidence intervals; the reshaped vs new-hire gap is a paired comparison.</li><li>6 pytest tests: shift coverage, reproducibility, same patients across schedules, more doctors gives shorter waits, urgent patients wait less.</li></ul>
+    </div>
+    <div>
+      <h3>Pipeline</h3>
+      <div class="flow"><div class="st"><i></i><div><b>Arrivals</b><span>Hourly profile, about 140 a day</span></div></div><div class="st"><i></i><div><b>Triage</b><span>2 nurses, CTAS priority</span></div></div><div class="st hot"><i></i><div><b>Physicians</b><span>8-hour shifts, finish the current patient at shift end</span></div></div><div class="st"><i></i><div><b>Tests and reassessment</b><span>About 90 minutes, no physician needed</span></div></div><div class="st"><i></i><div><b>Compare</b><span>20 fresh months, confidence intervals</span></div></div></div>
+      <h3>Interview notes</h3>
+      <details><summary>Why simulate instead of using a formula?</summary><p>Arrivals change by the hour and patients come back for reassessment. Queueing formulas assume steady conditions; a simulation handles the real pattern.</p></details><details><summary>How do you know the winner isn't just lucky?</summary><p>It's re-tested on 20 simulated months with different random seeds from the search.</p></details><details><summary>What would you need from a real hospital?</summary><p>Arrival times, triage levels and physician timestamps, to fit the arrival profile and care times from records.</p></details>
+    </div>
+  </div></div>
+  <div class="band"><div class="wrap limits">
+    <div><h3>Limits and assumptions</h3><ul><li>Inputs are typical values, not one hospital's data.</li><li>Physicians are the only bottleneck modelled. Beds, nurses and admitted patients waiting for a ward bed also drive waits.</li><li>The physician cost ($220 an hour, all-in) is an assumption; the comparison holds at any cost above zero.</li></ul></div>
+    <div class="why"><b>Repository vs live demo.</b> The results at the top come from the Python code on GitHub. The live demo above re-creates the idea in your browser with its own smaller synthetic data, so its numbers are different. Use the demo to explore; quote the repository.</div>
+  </div></div>
+</section>
+
+<!-- ============ 3 MINING ============ -->
+<section class="view" id="mineral-targets">
+  <div class="band deep"><div class="wrap phead">
+    <div>
+      <div class="sector">Mining · Gold exploration <span class="lbl">Portfolio project · synthetic data</span></div>
+      <h1>Correcting for glaciers: 7 gold discoveries from 20 drill targets, instead of 2</h1>
+      <p class="lede">A junior explorer can afford 20 drill targets on an Ontario property. Soil samples show gold, but glaciers moved it kilometres from where it came from. I mapped where to drill after moving it back.</p>
+      <div class="chips"><span>Python</span><span>NumPy</span><span>SciPy</span><span>scikit-learn</span><span>pytest</span></div>
+      <div class="kick"><a class="btn solid" href="https://github.com/Shivam3090/Mineral_Prospectivity">Code on GitHub</a><a class="btn" href="https://github.com/Shivam3090/Mineral_Prospectivity/blob/main/docs/decision_memo.md">Decision memo</a></div>
+    </div>
+    <div class="kpis"><div class="kpi"><div class="n pos">7 vs 2</div><div class="l">discoveries from the same 20 targets</div></div><div class="kpi"><div class="n pos">$428,571</div><div class="l">per discovery, vs $1.5M</div></div><div class="kpi"><div class="n pos">96%</div><div class="l">of undiscovered deposits in the top 5% of the map</div></div><div class="kpi"><div class="n ">3.5 km</div><div class="l">ice transport, estimated from known deposits</div></div></div>
+  </div></div>
+  <div class="band depthbar"><div class="wrap dbar"><div class="seg seg2" role="group" aria-label="How much detail"><button type="button" data-depth="exec" aria-pressed="true">Executive view</button><button type="button" data-depth="tech" aria-pressed="false">Technical view</button></div><span class="small mute">Executive view: the problem, results and recommendation. Technical view adds the method, tests and interview notes.</span></div></div>
+  <div class="band"><div class="wrap exec">
+    <div><h3>The problem</h3><p>Following the soil (till) gold anomalies where they were sampled finds fewer deposits than ignoring them, because the ice carried the gold 2 to 6 km south-southwest before dropping it.</p></div>
+    <div><h3>My role</h3><p>I built the synthetic property, the evidence layers, the transport estimate, the prospectivity model, the drill-target picker and the decision memo.</p></div>
+    <div><h3>What I found</h3><ul><li>Geology and magnetics alone: 4 discoveries from 20 targets.</li><li>Adding till gold as sampled makes it worse: 2 discoveries.</li><li>Shifting the till back 3.5 km toward the source: 7 discoveries, $428,571 each.</li></ul></div>
+    <div><h3>What I'd recommend</h3><p>Drill the 20 targets from the corrected map, after checking the ice-flow direction against mapped glacial striations. Drill in two phases of 10 and refit the model after the first.</p></div>
+  </div></div>
+
+  <div class="band paper"><div class="wrap">
+    <div class="sh"><h2>Built in Python: results from the repository</h2><p class="mute">A 200 × 200 grid of 250 m cells with rock types, the main fault, granite intrusions, magnetics and till gold, plus 60 deposits: 35 known (to train on) and 25 undiscovered (only to score). The ice-flow shift is estimated from the known deposits alone, then a logistic regression ranks every cell and a greedy plan picks 20 targets at least 1 km apart. 5 tests.</p></div>
+    <div class="scroll"><table>
+      <thead><tr><th>Model (20 targets at $150,000)</th><th class="r">Undiscovered deposits in top 5% of map</th><th class="r">Discoveries</th><th class="r">Cost per discovery</th></tr></thead>
+      <tbody>
+        <tr><td>Geology and geophysics only</td><td class="r">64%</td><td class="r">4</td><td class="r">$750,000</td></tr>
+        <tr><td>Plus till gold, as sampled</td><td class="r">60%</td><td class="r">2</td><td class="r">$1,500,000</td></tr>
+        <tr><td><b>Plus till gold, moved back up-ice</b></td><td class="r"><b>96%</b></td><td class="r"><b>7</b></td><td class="r"><b>$428,571</b></td></tr>
+      </tbody>
+    </table></div>
+    <p class="note">Glaciers carried the till gold about 3.5 km toward 210°, so the anomalies sit on empty ground: used as sampled, they make the drill plan worse than geology alone. Moved back up-ice, the same $3M budget finds 7 new deposits instead of 2. The live demo below is a browser version with its own data, so its numbers differ from the repository's.</p>
+  </div></div>
+
+  <div class="band"><div class="wrap">
+    <h2>Live demo: weight the evidence, plan the drill program</h2>
+    <p class="demotag">Interactive demo · runs in your browser on its own synthetic data, so the numbers differ from the repository results above.</p>
+    <p class="mute small">A logistic model fits to the known deposits when the page loads. Hidden deposits play the role of future discoveries and are never seen in training.</p>
+    <div class="demo">
+      <div class="panel ctl">
+        <label for="mi-w0">Fault proximity weight <output id="mi-w0o"></output></label><input type="range" id="mi-w0" min="-1" max="4" step="0.1">
+        <label for="mi-w1">Magnetic anomaly weight <output id="mi-w1o"></output></label><input type="range" id="mi-w1" min="-1" max="4" step="0.1">
+        <label for="mi-w2">Till gold anomaly weight <output id="mi-w2o"></output></label><input type="range" id="mi-w2" min="-1" max="4" step="0.1">
+        <label for="mi-w3">Greenstone host rock weight <output id="mi-w3o"></output></label><input type="range" id="mi-w3" min="-1" max="4" step="0.1">
+        <label class="ck"><input type="checkbox" id="mi-gc" checked>Correct till anomalies for glacial transport</label>
+        <button id="mi-fit">Fit weights to known deposits</button>
+        <label for="mi-n">Drill holes <output id="mi-no"></output></label><input type="range" id="mi-n" min="10" max="80" step="1" value="30">
+        <label for="mi-c">Cost per hole</label><div class="in"><span>$</span><input type="number" id="mi-c" value="220000" step="10000" min="0"></div>
+        <label class="ck"><input type="checkbox" id="mi-rev">Reveal hidden deposits</label>
+      </div>
+      <div>
+        <div class="kpis" id="mi-k"></div>
+        <figcaption>Gold prospectivity across the claim block<span>40 × 25 km, 500 m cells. Crosses are the selected drill targets.</span></figcaption>
+        <div class="mapbox"><canvas id="mi-map"></canvas></div>
+        <div class="legend"><span><i class="ramp"></i>Low to high prospectivity</span><span><i style="background:var(--ink);clip-path:polygon(50% 0,100% 100%,0 100%)"></i>Known deposit</span><span><i style="border:2px solid var(--acc);border-radius:50%"></i>Hidden deposit</span><span><i style="border-top:2px solid var(--ink);height:0;width:16px"></i>Mapped fault</span></div>
+        <figure><figcaption>Success-rate curve<span>Share of hidden deposits found when exploring the highest-ranked share of the area first. Diagonal: random exploration.</span></figcaption><div class="fig s" id="mi-fig"></div></figure>
+      </div>
+    </div>
+  </div></div>
+
+  <div class="band paper tech"><div class="wrap story">
+    <div>
+      <h3>How I approached it</h3>
+      <ul><li>200 × 200 grid of 250 m cells: rock type, distance to the main fault, intrusion edges, magnetics, till gold.</li><li>For every offset up to 6 km, measure till gold at that offset from the 35 known deposits; the richest offset is the transport estimate.</li><li>Logistic regression ranks every cell; the plan picks the top cells at least 1 km apart, skipping known deposits.</li><li>Scored only against 25 deposits the model never saw.</li></ul>
+      <h3>Data and testing</h3>
+      <ul><li>The transport estimate uses known deposits only, never the undiscovered ones.</li><li>A hit = a target within 500 m of an undiscovered deposit.</li><li>5 pytest tests: grid shifting, transport recovery, target spacing, hit counting, capture rate.</li></ul>
+    </div>
+    <div>
+      <h3>Pipeline</h3>
+      <div class="flow"><div class="st"><i></i><div><b>Map layers</b><span>Geology, fault, magnetics, till gold</span></div></div><div class="st hot"><i></i><div><b>Transport estimate</b><span>Best offset from known deposits</span></div></div><div class="st"><i></i><div><b>Model</b><span>Logistic regression per cell</span></div></div><div class="st"><i></i><div><b>Drill plan</b><span>20 targets, 1 km apart</span></div></div><div class="st"><i></i><div><b>Score</b><span>Against 25 undiscovered deposits</span></div></div></div>
+      <h3>Interview notes</h3>
+      <details><summary>Why not just use the raw till data?</summary><p>Its anomalies sit down-ice of the gold, so the model learns a signal that points at empty ground.</p></details><details><summary>How would you check the 3.5 km estimate on real ground?</summary><p>Against mapped glacial striations and the Ontario Geological Survey's ice-flow record.</p></details><details><summary>Why logistic regression and not something fancier?</summary><p>35 known deposits is very little data. A simple model is harder to over-fit and easier to explain to a geologist.</p></details>
+    </div>
+  </div></div>
+  <div class="band"><div class="wrap limits">
+    <div><h3>Limits and assumptions</h3><ul><li>Synthetic property; the generator contains the true ice-flow direction.</li><li>One straight-line transport is assumed; real ice flow in Ontario had several phases.</li><li>Real work would use spatial cross-validation, holding out whole blocks of the map.</li></ul></div>
+    <div class="why"><b>Repository vs live demo.</b> The results at the top come from the Python code on GitHub. The live demo above re-creates the idea in your browser with its own smaller synthetic data, so its numbers are different. Use the demo to explore; quote the repository.</div>
+  </div></div>
+</section>
+
+<!-- ============ 4 SECURITY ============ -->
+<section class="view" id="soc-ueba">
+  <div class="band deep"><div class="wrap phead">
+    <div>
+      <div class="sector">IT security · Alert triage <span class="lbl">Portfolio project · synthetic data</span></div>
+      <h1>From 336 security alerts a day to 20, catching all 14 attacks</h1>
+      <p class="lede">A security team can investigate about 20 alerts a day, but its fixed rules raise 336, so real attacks sit unread. I scored each person against their own normal behaviour instead.</p>
+      <div class="chips"><span>Python</span><span>pandas</span><span>NumPy</span><span>Robust statistics</span><span>MITRE ATT&amp;CK</span><span>pytest</span></div>
+      <div class="kick"><a class="btn solid" href="https://github.com/Shivam3090/SOC_UEBA_Detection">Code on GitHub</a><a class="btn" href="https://github.com/Shivam3090/SOC_UEBA_Detection/blob/main/docs/decision_memo.md">Decision memo</a></div>
+    </div>
+    <div class="kpis"><div class="kpi"><div class="n pos">336 → 20</div><div class="l">alerts a day</div></div><div class="kpi"><div class="n pos">14 of 14</div><div class="l">red-team attacks caught, vs 12</div></div><div class="kpi"><div class="n neg">about 0.7</div><div class="l">attacks the team would reach with rules, at 20 reviews a day</div></div><div class="kpi"><div class="n ">12 of 14</div><div class="l">alerts that named the right ATT&amp;CK technique</div></div></div>
+  </div></div>
+  <div class="band depthbar"><div class="wrap dbar"><div class="seg seg2" role="group" aria-label="How much detail"><button type="button" data-depth="exec" aria-pressed="true">Executive view</button><button type="button" data-depth="tech" aria-pressed="false">Technical view</button></div><span class="small mute">Executive view: the problem, results and recommendation. Technical view adds the method, tests and interview notes.</span></div></div>
+  <div class="band"><div class="wrap exec">
+    <div><h3>The problem</h3><p>Fixed rules judge everyone by one standard. Night-shift staff sign in at night and IT admins touch many machines, so they trip the rules every day and bury real attacks.</p></div>
+    <div><h3>My role</h3><p>I built the log generator with planted attacks, the daily features, the rules baseline, the behaviour scoring, the comparison and the decision memo.</p></div>
+    <div><h3>What I found</h3><ul><li>The rules do fire on 12 of 14 attacks, but among 336 alerts a day. A team that can work 20 a day would reach less than one.</li><li>Every night-shift worker trips the off-hours rule every day; IT admins raise 82 false alarms a day per 100 staff.</li><li>Scoring each person against their own last 14 days catches all 14, including 2 quiet data thefts kept under the 500 MB rule.</li></ul></div>
+    <div><h3>What I'd recommend</h3><p>Move the daily queue to behaviour baselines with the cut-off set to the team's capacity. Keep the rules running in the background for one quarter, and add peer-group scoring next.</p></div>
+  </div></div>
+
+  <div class="band paper"><div class="wrap">
+    <div class="sh"><h2>Built in Python: results from the repository</h2><p class="mute">30 days of synthetic sign-in and transfer logs (580,000 events, 1,500 staff in 5 roles) with 14 red-team attacks. Each person is scored against their own last 14 days with robust z-scores (median and MAD), and every alert names its MITRE ATT&amp;CK technique. The cut-off is set before any attack, to fit a team that can review 20 alerts a day. 7 tests.</p></div>
+    <div class="scroll"><table>
+      <thead><tr><th>Method (14 test days)</th><th class="r">Alerts a day</th><th class="r">Attacks caught</th><th class="r">Reached at 20 reviews a day</th></tr></thead>
+      <tbody>
+        <tr><td>Fixed rules</td><td class="r">336.5</td><td class="r">12 of 14</td><td class="r">about 0.7</td></tr>
+        <tr><td><b>Behaviour baselines (UEBA)</b></td><td class="r"><b>20.4</b></td><td class="r"><b>14 of 14</b></td><td class="r"><b>14</b></td></tr>
+      </tbody>
+    </table></div>
+    <p class="note">Night-shift workers trip the off-hours rule every day (about 100 false alarms per 100 staff) and IT admins trip the many-machines rule (82 per 100). Baselines also catch two quiet data thefts kept under the 500 MB rule, and the strongest signal named the right ATT&amp;CK technique for 12 of 14 attacks. The live demo below is a browser version with its own data, so its numbers differ from the repository's.</p>
+  </div></div>
+
+  <div class="band"><div class="wrap">
+    <h2>Live demo: tune the alert line for the analyst team</h2>
+    <p class="demotag">Interactive demo · runs in your browser on its own synthetic data, so the numbers differ from the repository results above.</p>
+    <p class="mute small">500 synthetic accounts, 14 days of baseline and 7 days scored. Twelve attacks are planted in the scored week across five techniques.</p>
+    <div class="demo">
+      <div class="panel ctl">
+        <label for="so-th">Anomaly score threshold <output id="so-tho"></output></label><input type="range" id="so-th" min="30" max="95" step="1" value="64">
+        <label for="so-m">Analyst minutes per alert</label><div class="in"><input type="number" id="so-m" value="25" min="1"><span>min</span></div>
+        <div class="scroll" style="margin-top:16px"><table id="so-cmp"></table></div>
+        <figcaption>Live sign-in feed</figcaption>
+        <div class="feed" id="so-feed" aria-live="off"></div>
+        <button class="ghost" id="so-pause">Pause feed</button>
+      </div>
+      <div>
+        <div class="kpis" id="so-k"></div>
+        <figcaption>Alert queue, highest scores first<span>Reasons compare the day with the account's own 14-day baseline.</span></figcaption>
+        <div class="scroll"><table id="so-q"></table></div>
+      </div>
+    </div>
+  </div></div>
+
+  <div class="band paper tech"><div class="wrap story">
+    <div>
+      <h3>How I approached it</h3>
+      <ul><li>One row per person per day: sign-ins, failures, off-hours sign-ins, distinct machines, new countries, MB sent out.</li><li>Each signal compared with the person's previous 14 days using a robust z-score (median and MAD), so one odd day can't hide the next.</li><li>The strongest signal names the MITRE ATT&amp;CK technique on the alert (T1110, T1078, T1021, T1567).</li><li>The cut-off is set on two days before any attack, to give about 20 alerts a day.</li></ul>
+      <h3>Data and testing</h3>
+      <ul><li>580,000 synthetic sign-in and transfer events for 1,500 staff in 5 roles, with 14 red-team attacks as the answer key.</li><li>The answer key is only used to score, never to detect.</li><li>7 pytest tests: robust z-scores, the night-shift case, lateral movement, new countries, capacity threshold.</li></ul>
+    </div>
+    <div>
+      <h3>Pipeline</h3>
+      <div class="flow"><div class="st"><i></i><div><b>Logs</b><span>Sign-ins and transfers, 30 days</span></div></div><div class="st"><i></i><div><b>Daily features</b><span>One row per person per day</span></div></div><div class="st hot"><i></i><div><b>Baselines</b><span>Robust z-scores vs own last 14 days</span></div></div><div class="st"><i></i><div><b>Queue</b><span>Top 20 a day, with ATT&amp;CK technique</span></div></div><div class="st"><i></i><div><b>Scoring</b><span>Against the red-team answer key</span></div></div></div>
+      <h3>Interview notes</h3>
+      <details><summary>Why median and MAD instead of mean and standard deviation?</summary><p>One extreme day inflates the standard deviation and hides the next one. Median and MAD barely move.</p></details><details><summary>What about a slow attacker who drifts their baseline?</summary><p>That's the main weakness. Comparing each person with their peer group (same role) is the fix I'd add next.</p></details><details><summary>How did you avoid tuning on the attacks?</summary><p>The cut-off was set on two days before any attack, then held fixed for the test.</p></details>
+    </div>
+  </div></div>
+  <div class="band"><div class="wrap limits">
+    <div><h3>Limits and assumptions</h3><ul><li>Synthetic logs, and the attacks are known in advance; a real red-team exercise would be needed to confirm.</li><li>New staff have no 14-day history and need peer-group scoring at first.</li><li>Only sign-in and transfer data; endpoint and network logs would add more signals.</li></ul></div>
+    <div class="why"><b>Repository vs live demo.</b> The results at the top come from the Python code on GitHub. The live demo above re-creates the idea in your browser with its own smaller synthetic data, so its numbers are different. Use the demo to explore; quote the repository.</div>
+  </div></div>
+</section>
+
+<!-- ============ 5 CONSULTING ============ -->
+<section class="view" id="consulting-margin">
+  <div class="band deep"><div class="wrap phead">
+    <div>
+      <div class="sector">IT consulting · Utilization and margin <span class="lbl">Portfolio project · synthetic data</span></div>
+      <h1>Finding $3.9M of margin hiding in idle hours and discounts</h1>
+      <p class="lede">A 280-consultant firm runs at a 36.5% gross margin and doesn't know why. I built the reporting pipeline from raw timesheets to a Power BI dashboard, found where margin leaks, and sized the two biggest fixes.</p>
+      <div class="chips"><span>Python</span><span>DuckDB</span><span>dbt</span><span>SQL</span><span>Power BI</span><span>DAX</span></div>
+      <div class="kick"><a class="btn solid" href="https://github.com/Shivam3090/Consulting_Utilization_BI">Code on GitHub</a><a class="btn" href="https://github.com/Shivam3090/Consulting_Utilization_BI/blob/main/docs/decision_memo.md">Decision memo</a></div>
+    </div>
+    <div class="kpis"><div class="kpi"><div class="n pos">$3.9M</div><div class="l">a year in two margin levers, at full capture</div></div><div class="kpi"><div class="n pos">36.5% → 38.4%</div><div class="l">gross margin if half is captured</div></div><div class="kpi"><div class="n neg">$7.9M</div><div class="l">given away in discounts</div></div><div class="kpi"><div class="n ">35</div><div class="l">automated data-quality tests</div></div></div>
+  </div></div>
+  <div class="band depthbar"><div class="wrap dbar"><div class="seg seg2" role="group" aria-label="How much detail"><button type="button" data-depth="exec" aria-pressed="true">Executive view</button><button type="button" data-depth="tech" aria-pressed="false">Technical view</button></div><span class="small mute">Executive view: the problem, results and recommendation. Technical view adds the method, tests and interview notes.</span></div></div>
+  <div class="band"><div class="wrap exec">
+    <div><h3>The problem</h3><p>Utilization looked close to target at 73.4%, so leadership assumed staffing was fine. But the firm billed $62.3M on $39.5M of labour cost and gave away $7.9M in discounts.</p></div>
+    <div><h3>My role</h3><p>I designed the metrics, built the dbt pipeline and its tests, built the three-page Power BI report with DAX measures, and wrote the lever analysis and the decision memo.</p></div>
+    <div><h3>What I found</h3><ul><li>Two practices drag the average down: SAP and ERP at 63.2% utilization and App Modernization at 66.1%. Their unsold hours are worth $3.16M a year.</li><li>Public Sector clients get 13.4% off standard rates, versus 8.9% to 11.5% elsewhere. Capping that at 10% is worth $0.72M.</li><li>Calgary has the lowest utilization of any city, at 68.5%.</li></ul></div>
+    <div><h3>What I'd recommend</h3><p>Move under-used SAP and App Modernization consultants onto Cloud and Data work, slow hiring in those two practices, and cap Public Sector discounts at 10% with practice-lead approval for exceptions.</p></div>
+  </div></div>
+
+  <div class="band paper"><div class="wrap">
+    <div class="sh"><h2>Built with DuckDB, dbt and Power BI: results from the repository</h2><p class="mute">A Python generator writes raw timesheets with real-world problems (duplicates, missing project IDs, hours logged after a consultant left). dbt cleans them into a star schema with 35 data-quality tests, including row and revenue reconciliation. A three-page Power BI report and a Python script size the levers.</p></div>
+    <div class="scroll"><table>
+      <thead><tr><th>Practice</th><th class="r">Utilization</th><th class="r">Realization</th><th class="r">Gross margin</th></tr></thead>
+      <tbody>
+        <tr><td><b>SAP and ERP</b></td><td class="r"><b>63.2%</b></td><td class="r">83.7%</td><td class="r"><b>22.3%</b></td></tr>
+        <tr><td><b>App Modernization</b></td><td class="r"><b>66.1%</b></td><td class="r">86.3%</td><td class="r"><b>27.8%</b></td></tr>
+        <tr><td>Strategy and Change</td><td class="r">71.6%</td><td class="r">86.4%</td><td class="r">32.7%</td></tr>
+        <tr><td>Cloud and Platform</td><td class="r">78.4%</td><td class="r">89.8%</td><td class="r">41.5%</td></tr>
+        <tr><td>Cybersecurity</td><td class="r">79.8%</td><td class="r">93.6%</td><td class="r">45.0%</td></tr>
+        <tr><td>Data and AI</td><td class="r">83.0%</td><td class="r">92.4%</td><td class="r">45.9%</td></tr>
+        <tr><td><b>Firm</b></td><td class="r"><b>73.4%</b></td><td class="r"><b>88.7%</b></td><td class="r"><b>36.5%</b></td></tr>
+      </tbody>
+    </table></div>
+    <p class="note">$62.3M billed on $39.5M labour cost, with $7.9M given away in discounts. Lifting SAP and ERP and App Modernization to 75% utilization is worth $3.2M; capping Public Sector discounts at 10% (from 13.4%) is worth $0.7M. Capturing half of both raises gross margin from 36.5% to 38.4%. The live demo below is a browser version with its own data, so its numbers differ from the repository's.</p>
+  </div></div>
+
+  <div class="band"><div class="wrap">
+    <h2>Live demo: the partner dashboard and what-if levers</h2>
+    <p class="demotag">Interactive demo · runs in your browser on its own synthetic data, so the numbers differ from the repository results above.</p>
+    <p class="mute small">280 synthetic consultants, standard Canadian rate cards by level. Filters and levers recalculate everything below.</p>
+    <div class="demo">
+      <div class="panel ctl">
+        <label for="co-city">City</label><select id="co-city"></select>
+        <label for="co-prac">Practice</label><select id="co-prac"></select>
+        <label for="co-t">Utilization target <output id="co-to"></output></label><input type="range" id="co-t" min="0.6" max="0.9" step="0.01" value="0.75">
+        <h3 style="margin-top:22px">What-if levers</h3>
+        <label for="co-k">Reskill bench consultants into Data and Cloud <output id="co-ko"></output></label><input type="range" id="co-k" min="0" max="30" step="1" value="12">
+        <label for="co-r">Realization gain from discount approvals <output id="co-ro"></output></label><input type="range" id="co-r" min="0" max="6" step="0.5" value="3">
+        <div class="kpis" id="co-w" style="margin-top:16px"></div>
+      </div>
+      <div>
+        <div class="kpis" id="co-k1"></div>
+        <figcaption>Billable utilization by practice<span>Hours-weighted. Black tick: target. Red: below target.</span></figcaption>
+        <div class="rows" id="co-rows"></div>
+        <figcaption>Utilization by city and practice</figcaption>
+        <div class="scroll"><table class="heat" id="co-heat"></table></div>
+      </div>
+    </div>
+  </div></div>
+
+  <div class="band paper tech"><div class="wrap story">
+    <div>
+      <h3>How I approached it</h3>
+      <ul><li>Defined each metric once: utilization = billable ÷ available hours; realization = billed ÷ standard value; gross margin = (billed − labour cost) ÷ billed.</li><li>Staging models clean the raw data; every dropped row goes to a rejected table with a reason.</li><li>A star schema (2 dimensions, 2 facts) feeds Power BI; DAX measures handle targets and revenue below target.</li><li>A Python script sizes each lever at 25%, 50% and 100% capture.</li></ul>
+      <h3>Data and testing</h3>
+      <ul><li>35 dbt tests: keys, accepted values, relationships, no hours after a consultant left, capacity limits.</li><li>Row reconciliation: 4,314 raw timesheet rows = 4,275 clean + 39 rejected.</li><li>Revenue reconciliation: billed value matches across both fact tables, and the Power BI total matches dbt.</li></ul>
+    </div>
+    <div>
+      <h3>Pipeline</h3>
+      <div class="flow"><div class="st"><i></i><div><b>Raw timesheets</b><span>Generator with duplicates, missing IDs, late hours</span></div></div><div class="st"><i></i><div><b>dbt staging</b><span>Clean views and a rejected-rows table</span></div></div><div class="st hot"><i></i><div><b>dbt marts</b><span>Star schema, 35 tests</span></div></div><div class="st"><i></i><div><b>Power BI</b><span>Overview, practice and city, pricing</span></div></div><div class="st"><i></i><div><b>Lever sizing</b><span>Python, docs/levers.csv</span></div></div></div>
+      <h3>Interview notes</h3>
+      <details><summary>Why does the dashboard show $3.8M but the memo $3.2M?</summary><p>The dashboard prices missing hours at list rates; the memo prices them at what those practices actually achieve after discounts. Both are labelled.</p></details><details><summary>Why count labour cost on available hours, not billed hours?</summary><p>The firm pays consultants whether they bill or not. Counting only billed hours hides the cost of idle time.</p></details><details><summary>How do you know nothing was lost in cleaning?</summary><p>A test checks that raw rows equal clean plus rejected rows, and every rejected row has a reason.</p></details>
+    </div>
+  </div></div>
+  <div class="band"><div class="wrap limits">
+    <div><h3>Limits and assumptions</h3><ul><li>Synthetic data: the generator built in the patterns the analysis finds, so the value here is the method.</li><li>The utilization lever assumes there's demand for the extra hours. If SAP work is shrinking, reskilling matters more than selling.</li><li>A discount cap may lose some Public Sector bids; the 25% and 50% scenarios allow for that.</li></ul></div>
+    <div class="why"><b>Repository vs live demo.</b> The results at the top come from the Python code on GitHub. The live demo above re-creates the idea in your browser with its own smaller synthetic data, so its numbers are different. Use the demo to explore; quote the repository.</div>
+  </div></div>
+</section>
+
+<!-- ============ 6 TELECOM ============ -->
+<section class="view" id="telecom-churn">
+  <div class="band deep"><div class="wrap phead">
+    <div>
+      <div class="sector">Telecom · Retention experiment <span class="lbl">Portfolio project · synthetic data</span></div>
+      <h1>The retention offer worked, but rolling it out to everyone would lose $1.2M</h1>
+      <p class="lede">A wireless carrier tested a $10 a month bill credit on 40,000 customers. Churn fell, so the obvious move was to give it to everyone. I checked whether that would actually make money.</p>
+      <div class="chips"><span>Python</span><span>DuckDB</span><span>SQL</span><span>SciPy</span><span>pytest</span></div>
+      <div class="kick"><a class="btn solid" href="https://github.com/Shivam3090/Telecom_Churn_AB_Test">Code on GitHub</a><a class="btn" href="https://github.com/Shivam3090/Telecom_Churn_AB_Test/blob/main/docs/decision_memo.md">Decision memo</a></div>
+    </div>
+    <div class="kpis"><div class="kpi"><div class="n neg">−$1.21M</div><div class="l">per 100,000 customers if offered to everyone</div></div><div class="kpi"><div class="n pos">+$0.54M</div><div class="l">if offered only to new month-to-month customers</div></div><div class="kpi"><div class="n pos">13.4% → 10.2%</div><div class="l">90-day churn, all customers</div></div><div class="kpi"><div class="n ">9</div><div class="l">quality gates that stop bad data</div></div></div>
+  </div></div>
+  <div class="band depthbar"><div class="wrap dbar"><div class="seg seg2" role="group" aria-label="How much detail"><button type="button" data-depth="exec" aria-pressed="true">Executive view</button><button type="button" data-depth="tech" aria-pressed="false">Technical view</button></div><span class="small mute">Executive view: the problem, results and recommendation. Technical view adds the method, tests and interview notes.</span></div></div>
+  <div class="band"><div class="wrap exec">
+    <div><h3>The problem</h3><p>The test looked like a clear win: churn dropped 3.2 points. But each credit costs about $28, and a saved customer is worth about $470, so the offer only pays where it prevents about 6 churns per 100 customers.</p></div>
+    <div><h3>My role</h3><p>I built the bronze, silver and gold data pipeline with its quality gates, checked the experiment was trustworthy, measured the effect for each customer group, and wrote the decision memo.</p></div>
+    <div><h3>What I found</h3><ul><li>New month-to-month customers: churn falls from 27.5% to 17.2%. Net +$20.80 per customer offered.</li><li>Longer-term month-to-month customers: 14.2% to 12.5%. Net −$20.42.</li><li>Contract customers: no meaningful change. Net −$27.67. They were going to stay anyway.</li></ul></div>
+    <div><h3>What I'd recommend</h3><p>Offer the credit only to month-to-month customers in their first year, keep a 10% holdout to keep measuring, and re-check churn at 6 months before scaling up.</p></div>
+  </div></div>
+
+  <div class="band paper"><div class="wrap">
+    <div class="sh"><h2>Built with Python, DuckDB and SQL: results from the repository</h2><p class="mute">A bronze, silver and gold pipeline cleans four raw extracts (CRM, usage, experiment log, billing), with 9 quality gates that stop the run if anything fails. The analysis checks the experiment is trustworthy (sample ratio, balance, Holm correction), then measures the effect and the dollar value for each customer group. 6 tests cover the statistics.</p></div>
+    <div class="scroll"><table>
+      <thead><tr><th>Customer group (39,840 in test)</th><th class="r">Churn without → with offer</th><th class="r">Change, 95% CI</th><th class="r">Net per customer</th></tr></thead>
+      <tbody>
+        <tr><td><b>Month-to-month, under 1 year</b></td><td class="r">27.5% → 17.2%</td><td class="r">−10.3 pts (−11.9 to −8.7)</td><td class="r"><b>+$20.80</b></td></tr>
+        <tr><td>Month-to-month, 1 year or more</td><td class="r">14.2% → 12.5%</td><td class="r">−1.7 pts (−3.0 to −0.4)</td><td class="r">−$20.42</td></tr>
+        <tr><td>On contract</td><td class="r">5.4% → 5.1%</td><td class="r">−0.3 pts, not significant</td><td class="r">−$27.67</td></tr>
+        <tr><td><b>Everyone</b></td><td class="r"><b>13.4% → 10.2%</b></td><td class="r">−3.2 pts (−3.9 to −2.6)</td><td class="r"><b>−$12.09</b></td></tr>
+      </tbody>
+    </table></div>
+    <p class="note">The offer clearly reduces churn, yet each credit costs about $28 and a saved customer is worth about $470, so it pays only where it prevents about 6 churns per 100. Per 100,000 customers, a blanket rollout loses $1.21M; targeting new month-to-month customers earns $0.54M. The live demos below are browser versions with their own data, so their numbers differ from the repository's.</p>
+  </div></div>
+
+  <div class="band"><div class="wrap">
+    <h2>Live demo: how the pipeline would run in production (simulated)</h2>
+    <p class="demotag">Interactive demo · runs in your browser on its own synthetic data, so the numbers differ from the repository results above.</p>
+    <p class="mute small">Run it, then inject a schema change in the billing feed and run it again to see data-quality gates quarantine the bad batch.</p>
+    <div class="pipe" id="te-pipe"></div>
+    <div class="demo" style="margin-top:16px">
+      <div class="panel ctl">
+        <label class="ck"><input type="checkbox" id="te-drift">Inject billing schema change (plan_code renamed)</label>
+        <button id="te-run">Run nightly pipeline</button>
+        <p class="small mute" id="te-stat" style="margin-top:12px">Last run: not started</p>
+      </div>
+      <div class="scroll"><table id="te-dq"></table></div>
+    </div>
+
+    <h2 style="margin-top:44px">Live demo: analyse the retention experiment</h2>
+    <p class="mute small">15,000 customers per arm, randomized. Edit the counts to test any result; the business inputs drive the rollout value.</p>
+    <div class="demo">
+      <div class="panel ctl">
+        <label for="ab-nc">Control customers</label><input type="number" id="ab-nc" min="1">
+        <label for="ab-xc">Control churned in 90 days</label><input type="number" id="ab-xc" min="0">
+        <label for="ab-nt">Offer customers</label><input type="number" id="ab-nt" min="1">
+        <label for="ab-xt">Offer churned in 90 days</label><input type="number" id="ab-xt" min="0">
+        <label for="ab-arpu">Monthly revenue per user</label><div class="in"><span>$</span><input type="number" id="ab-arpu" value="85" min="0"></div>
+        <label for="ab-mo">Extra months kept when saved</label><input type="number" id="ab-mo" value="24" min="0">
+        <label for="ab-cost">Offer cost per customer</label><div class="in"><span>$</span><input type="number" id="ab-cost" value="20" min="0"></div>
+      </div>
+      <div>
+        <div class="kpis" id="ab-k"></div>
+        <figcaption>Effect by segment, with 95% confidence intervals<span>Value per customer offered = churn reduction × margin kept − offer cost. Margin is 55% of revenue.</span></figcaption>
+        <div class="scroll"><table id="ab-seg"></table></div>
+      </div>
+    </div>
+  </div></div>
+
+  <div class="band paper tech"><div class="wrap story">
+    <div>
+      <h3>How I approached it</h3>
+      <ul><li>Bronze keeps raw files as received; silver types, de-duplicates and standardises them; gold has one row per test customer.</li><li>Before reading results: sample-ratio check (p = 0.68) and a balance check on bill size, tenure, usage and support calls.</li><li>Two-proportion tests with 95% confidence intervals, and a Holm correction because three groups are tested.</li><li>Value per customer = churn points prevented × customer value − credit cost.</li></ul>
+      <h3>Data and testing</h3>
+      <ul><li>9 quality gates, including reconciliation: every raw test customer ends up in gold or in the rejected table.</li><li>Rejected: 90 customers logged in both test groups, 70 who cancelled before the test, 60 impossible usage readings.</li><li>6 pytest tests check the statistics functions against hand calculations.</li></ul>
+    </div>
+    <div>
+      <h3>Pipeline</h3>
+      <div class="flow"><div class="st"><i></i><div><b>Raw extracts</b><span>CRM, usage, experiment log, billing</span></div></div><div class="st"><i></i><div><b>Bronze</b><span>Files as received, with source and load time</span></div></div><div class="st"><i></i><div><b>Silver</b><span>Typed, de-duplicated, rejects with reasons</span></div></div><div class="st hot"><i></i><div><b>Gold</b><span>One row per test customer</span></div></div><div class="st"><i></i><div><b>Analysis</b><span>Trust checks, effects, value by group</span></div></div></div>
+      <h3>Interview notes</h3>
+      <details><summary>The p-value was tiny. Why not roll it out?</summary><p>Statistical significance says the effect is real, not that it pays. The value depends on who it's offered to.</p></details><details><summary>Why the Holm correction?</summary><p>Testing three groups raises the chance of a false win. Holm adjusts the p-values for that.</p></details><details><summary>How does this map to Databricks?</summary><p>Same medallion layers: Delta tables per layer, scheduled jobs, and quality expectations that block downstream tables.</p></details>
+    </div>
+  </div></div>
+  <div class="band"><div class="wrap limits">
+    <div><h3>Limits and assumptions</h3><ul><li>Synthetic data, with the true effect by group built into the generator.</li><li>90 days is short; some saved customers may leave when the credit ends.</li><li>Groups were defined before the analysis. Searching many groups for a winner would need a fresh test.</li></ul></div>
+    <div class="why"><b>Repository vs live demo.</b> The results at the top come from the Python code on GitHub. The live demo above re-creates the idea in your browser with its own smaller synthetic data, so its numbers are different. Use the demo to explore; quote the repository.</div>
+  </div></div>
+</section>
+</main>
+
+<script>
+{
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const rng=a=>()=>{a|=0;a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296};
+const gs=r=>{const u=r()||1e-9,v=r();return Math.sqrt(-2*Math.log(u))*Math.cos(2*Math.PI*v)};
+const pois=(r,l)=>{const L=Math.exp(-l);let k=0,p=1;do{k++;p*=r()}while(p>L);return k-1};
+const sig=z=>1/(1+Math.exp(-z));
+const fmt=(n,d=0)=>Number(n).toLocaleString('en-CA',{maximumFractionDigits:d,minimumFractionDigits:d});
+const money=n=>{const a=Math.abs(n),s=n<0?'−':'';return a>=1e9?s+'$'+fmt(a/1e9,2)+'B':a>=1e6?s+'$'+fmt(a/1e6,1)+'M':a>=1e3?s+'$'+fmt(a/1e3,0)+'K':s+'$'+fmt(a,0)};
+const pct=(x,d=1)=>fmt(x*100,d)+'%';
+const mins=m=>m>=90?fmt(m/60,1)+' h':fmt(m,0)+' min';
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const V={};
+const kpis=(el,items)=>{el.innerHTML=items.map(([n,l,a])=>`<div class="kpi"><div class="n${a?' a':''}">${n}</div><div class="l">${l}</div></div>`).join('')};
+const num=id=>{const v=parseFloat($(id).value);return Number.isFinite(v)?v:0};
+
+/* ---------- logistic regression by Newton's method ---------- */
+function solve(A,b){const n=b.length;A=A.map(r=>r.slice());b=b.slice();for(let i=0;i<n;i++){let p=i;for(let k=i+1;k<n;k++)if(Math.abs(A[k][i])>Math.abs(A[p][i]))p=k;[A[i],A[p]]=[A[p],A[i]];[b[i],b[p]]=[b[p],b[i]];const d=A[i][i]||1e-12;for(let k=i+1;k<n;k++){const f=A[k][i]/d;for(let j=i;j<n;j++)A[k][j]-=f*A[i][j];b[k]-=f*b[i]}}const x=Array(n).fill(0);for(let i=n-1;i>=0;i--){let s=b[i];for(let j=i+1;j<n;j++)s-=A[i][j]*x[j];x[i]=s/(A[i][i]||1e-12)}return x}
+function fitLR(X,y,l2=1e-3,it=30){const n=X.length,p=X[0].length,mu=Array(p).fill(0),sd=Array(p).fill(0);
+  for(const x of X)for(let j=0;j<p;j++)mu[j]+=x[j]/n;for(const x of X)for(let j=0;j<p;j++)sd[j]+=(x[j]-mu[j])**2/n;for(let j=0;j<p;j++)sd[j]=Math.sqrt(sd[j])||1;
+  const Z=X.map(x=>[1,...x.map((v,j)=>(v-mu[j])/sd[j])]),q=p+1,m=y.reduce((a,b)=>a+b,0)/n;let be=Array(q).fill(0);be[0]=Math.log(m/(1-m));
+  for(let k=0;k<it;k++){const H=Array.from({length:q},()=>Array(q).fill(0)),g=Array(q).fill(0);
+    for(let i=0;i<n;i++){const z=Z[i];let s=0;for(let a=0;a<q;a++)s+=be[a]*z[a];const pi=sig(s),w=pi*(1-pi),e=y[i]-pi;for(let a=0;a<q;a++){g[a]+=e*z[a];const wa=w*z[a];for(let c=a;c<q;c++)H[a][c]+=wa*z[c]}}
+    for(let a=0;a<q;a++){for(let c=0;c<a;c++)H[a][c]=H[c][a];if(a){H[a][a]+=l2*n;g[a]-=l2*n*be[a]}}
+    const d=solve(H,g),nm=Math.hypot(...d),k2=nm>2?2/nm:1;if(!Number.isFinite(nm))break;be=be.map((v,a)=>v+k2*d[a])}
+  return{b:be[0],w:be.slice(1),mu,sd,lo:x=>{let s=be[0];for(let j=0;j<p;j++)s+=be[j+1]*(x[j]-mu[j])/sd[j];return s},contrib:x=>x.map((v,j)=>be[j+1]*(v-mu[j])/sd[j])}}
+function auc(sc,y){const id=sc.map((s,i)=>i).sort((a,b)=>sc[a]-sc[b]);let r=0,np=0,i=0;while(i<id.length){let j=i;while(j+1<id.length&&sc[id[j+1]]===sc[id[i]])j++;const avg=(i+j)/2+1;for(let k=i;k<=j;k++)if(y[id[k]]){r+=avg;np++}i=j+1}const nn=y.length-np;return(r-np*(np+1)/2)/(np*nn)}
+
+/* ---------- SVG charts ---------- */
+const RO=new ResizeObserver(es=>es.forEach(e=>draw(e.target)));
+const chart=(el,o)=>{if(!el._o)RO.observe(el);el._o=o;draw(el)};
+function ticks(a,b,n){const s=(b-a)/n||1,m=10**Math.floor(Math.log10(s)),f=s/m,st=(f<1.5?1:f<3?2:f<7?5:10)*m,t=[];for(let v=Math.ceil(a/st-1e-9)*st;v<=b+st*1e-6;v+=st)t.push(+v.toFixed(10));return t}
+function draw(el){const o=el._o;if(!o)return;const W=el.clientWidth,H=el.clientHeight;if(!W||!H)return;
+  const mini=o.mini,nar=W<520,named=o.series.some(s=>s.name);
+  const L=mini?3:(o.left??54),Rm=mini?3:(named&&!nar?96:14),T=mini?5:16,B=mini?5:(o.xlab?44:28);
+  const xs=o.x,xd=o.xd||[Math.min(...xs),Math.max(...xs)];
+  const all=o.series.flatMap(s=>s.y).filter(Number.isFinite);if(o.hline)all.push(o.hline.y);
+  let y0=o.ymin??Math.min(0,...all),y1=o.ymax??Math.max(...all);if(y1<=y0)y1=y0+1;
+  const yt=mini?[]:ticks(y0,y1,nar?3:4);if(!mini){if(o.ymax==null)y1=Math.max(y1,yt[yt.length-1]);if(o.ymin==null)y0=Math.min(y0,yt[0])}
+  const X=v=>L+(v-xd[0])/(xd[1]-xd[0]||1)*(W-L-Rm),Y=v=>T+(1-(v-y0)/(y1-y0))*(H-T-B);
+  let h='';
+  if(!mini){for(const v of yt)if(v>=y0-1e-9&&v<=y1+1e-9)h+=`<line class="grid" x1="${L}" x2="${W-Rm}" y1="${Y(v)}" y2="${Y(v)}"/><text x="${L-8}" y="${Y(v)+4}" text-anchor="end">${(o.yf||fmt)(v)}</text>`;
+    const xt=(o.xt||ticks(xd[0],xd[1],nar?3:6)).filter((v,i)=>!(nar&&o.xt&&i%2));for(const v of xt)h+=`<text x="${X(v)}" y="${H-B+19}" text-anchor="middle">${(o.xf||fmt)(v)}</text>`;
+    if(o.xlab)h+=`<text x="${(L+W-Rm)/2}" y="${H-6}" text-anchor="middle">${o.xlab}</text>`;
+    if(y0<=0&&y1>=0)h+=`<line class="base" x1="${L}" x2="${W-Rm}" y1="${Y(0)}" y2="${Y(0)}"/>`}
+  if(o.hline){const y=Y(o.hline.y);h+=`<line class="ln c-ink dash" style="stroke-width:1.5" x1="${L}" x2="${W-Rm}" y1="${y}" y2="${y}"/>`;if(!mini)h+=`<text class="lab" x="${W-Rm-6}" y="${y-7}" text-anchor="end">${o.hline.label}</text>`}
+  const ends=[];
+  for(const s of o.series){const pts=s.y.map((v,i)=>[X(xs[i]),Y(v)]).filter(p=>Number.isFinite(p[1]));
+    if(s.type==='bar'){const bw=Math.max(1,(W-L-Rm)/xs.length*.7),zb=Y(Math.max(y0,0));for(const[x,y]of pts)h+=`<rect class="${s.c==='acc'?'bar-acc':'bar-q'}" x="${x-bw/2}" y="${Math.min(y,zb)}" width="${bw}" height="${Math.abs(zb-y)}"/>`}
+    else{let d='';pts.forEach(([x,y],i)=>{if(s.type==='step'&&i){d+=`H${x}V${y}`}else d+=(i?'L':'M')+x+','+y});if(s.type==='step'&&pts.length){const st=(X(xs[1])-X(xs[0]))||0;d+=`H${pts[pts.length-1][0]+st}`}
+      h+=`<path class="ln c-${s.c||'q'}${s.dash?' dash':''}" d="${d}"/>`;if(s.name&&!mini&&pts.length)ends.push([pts[pts.length-1],s])}}
+  ends.sort((a,b)=>a[0][1]-b[0][1]);let last=-99;for(const[[x,y],s]of ends){const yy=Math.max(y+4,last+16);last=yy;h+=nar?'':`<text class="${s.c==='acc'?'labA':'lab'}" x="${x+8}" y="${yy}">${s.name}</text>`}
+  if(o.mark){const x=X(o.mark.x),y=Y(o.mark.y);h+=`<line class="mk" x1="${x}" x2="${x}" y1="${T}" y2="${H-B}"/><circle class="pt" cx="${x}" cy="${y}" r="6"/>`;if(!mini&&o.mark.label){const right=x<W*.6;h+=`<text class="labA" x="${right?x+12:x-12}" y="${T+14}" text-anchor="${right?'start':'end'}">${o.mark.label}</text>`}}
+  el.innerHTML=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(o.alt||'chart')}">${h}</svg>`}
+
+/* =================== 1 FRAUD =================== */
+const FR=(()=>{const r=rng(11),N=60000,rows=[];
+  for(let i=0;i<N;i++){const f=r()<.008;rows.push({f:+f,amt:Math.exp(f?Math.log(150)+1.1*gs(r):Math.log(60)+.9*gs(r)),cnp:+(r()<(f?.65:.35)),nd:+(r()<(f?.22:.04)),dist:Math.exp(f?Math.log(30)+1.5*gs(r):Math.log(6)+1.2*gs(r)),vel:pois(r,f?2:.9),ng:+(r()<(f?.25:.1)),mcc:f?r()**.8:r()**2})}
+  const fx=t=>[Math.log(t.amt),t.cnp,t.nd,Math.log1p(t.dist),t.vel,t.ng,t.mcc];
+  const tr=rows.slice(0,42000),te=rows.slice(42000);
+  const m=fitLR(tr.map(fx),tr.map(t=>t.f));
+  const sc=te.map(t=>sig(m.lo(fx(t)))),y=te.map(t=>t.f);
+  const rule=t=>t.amt>600||(t.cnp&&t.dist>250)||t.vel>=6||(t.nd&&t.amt>300);
+  const rf=te.map(rule);
+  let tpR=0,fpR=0,cR=0;te.forEach((t,i)=>{if(rf[i]){if(t.f){tpR++;cR+=t.amt}else fpR++}});
+  const nF=y.reduce((a,b)=>a+b,0),fraudAmt=te.reduce((a,t)=>a+(t.f?t.amt:0),0);
+  const cum=key=>{const o=key.map((v,i)=>i).sort((a,b)=>key[b]-key[a]),tp=[0],fp=[0],ca=[0];o.forEach(i=>{tp.push(tp.at(-1)+y[i]);fp.push(fp.at(-1)+(1-y[i]));ca.push(ca.at(-1)+(y[i]?te[i].amt:0))});const at=th=>{let lo=0,hi=o.length;while(lo<hi){const md=(lo+hi)>>1;if(key[o[md]]>=th)lo=md+1;else hi=md}return lo};return{o,tp,fp,ca,at}};
+  const P=cum(sc),E=cum(sc.map((p,i)=>p*te[i].amt));
+  const kEq=P.tp.findIndex(v=>v>=tpR),kEqE=E.tp.findIndex(v=>v>=tpR);
+  const SCALE=100000*365/te.length;
+  return{m,fx,te,sc,y,auc:auc(sc,y),rauc:auc(rf.map(Number),y),tpR,fpR,cR,nF,fraudAmt,P,E,kEq,SCALE}})();
+const TH=[];for(let t=4;t<=300;t+=2)TH.push(t);
+const FN=['Amount','Card not present','New device','Distance from home','Velocity in the last hour','Overnight','Merchant risk'];
+const frVal=(C,k,rc,fc)=>C.ca[k]-rc*k-fc*C.fp[k];
+const frRuleVal=(rc,fc)=>FR.cR-rc*(FR.tpR+FR.fpR)-fc*FR.fpR;
+const frBest=(rc,fc)=>{let best=-1e18,bt=0;for(const t of TH){const v=frVal(FR.E,FR.E.at(t),rc,fc);if(v>best){best=v;bt=t}}return bt};
+const frBestP=(rc,fc)=>{let best=-1e18,bt=.5;for(let t=.02;t<=.981;t+=.01){const v=frVal(FR.P,FR.P.at(t),rc,fc);if(v>best){best=v;bt=t}}return best};
+function frUpdate(){const th=num('#fr-th'),rc=num('#fr-rc'),fc=num('#fr-fc'),C=FR.E,k=C.at(th),tp=C.tp[k],fp=C.fp[k],fn=FR.nF-tp,tn=FR.te.length-k-fn;
+  $('#fr-tho').textContent='$'+fmt(th);
+  const val=frVal(C,k,rc,fc)*FR.SCALE,rv=frRuleVal(rc,fc)*FR.SCALE;
+  kpis($('#fr-k'),[[pct(C.ca[k]/FR.fraudAmt,0),'of fraud dollars stopped',1],[pct(tp/FR.nF,0),'of fraud cases caught'],[pct(k?tp/k:0,1),'of alerts are fraud'],[money(val-rv),'a year versus the rules engine',1]]);
+  $('#fr-cm').innerHTML=`<div class="h"></div><div class="h">Fraud</div><div class="h">Legitimate</div><div class="h">Alert</div><div class="g">${fmt(tp)}</div><div class="b">${fmt(fp)}</div><div class="h">No alert</div><div class="b">${fmt(fn)}</div><div class="g">${fmt(tn)}</div>`;
+  const vs=TH.map(t=>frVal(C,C.at(t),rc,fc)*FR.SCALE/1e6);
+  chart($('#fr-fig'),{left:66,x:TH,xd:[0,300],series:[{y:vs,c:'acc',name:'Model'}],hline:{y:rv/1e6,label:'Rules engine'},mark:{x:th,y:val/1e6,label:money(val)},yf:v=>'$'+fmt(v,0)+'M',xf:v=>'$'+fmt(v),xlab:'Alert when expected loss exceeds',alt:'Net value by threshold'});
+  txUpdate()}
+function txUpdate(){const t={amt:Math.max(1,num('#tx-amt')),cnp:+$('#tx-cnp').checked,nd:+$('#tx-nd').checked,dist:Math.max(0,num('#tx-dist')),vel:Math.max(0,num('#tx-vel')),ng:+$('#tx-ng').checked,mcc:num('#tx-mcc')};
+  const x=FR.fx(t),p=sig(FR.m.lo(x)),th=num('#fr-th'),c=FR.m.contrib(x),el=p*t.amt;
+  const tier=el>=th&&p>=.8?'Decline':el>=th?'SMS confirm':'Approve';
+  kpis($('#tx-k'),[[pct(p,1),'fraud probability',1],[money(el),'expected loss'],[tier,'decision at $'+fmt(th)+' threshold']]);
+  const mx=Math.max(...c.map(Math.abs),.1);
+  $('#tx-rows').innerHTML=c.map((v,i)=>[v,i]).sort((a,b)=>b[0]-a[0]).map(([v,i])=>`<div class="row"><span>${FN[i]}</span><span class="tr"><b class="${v>0?'a':''}" style="left:${v>0?50:50-Math.abs(v)/mx*50}%;width:${Math.abs(v)/mx*50}%"></b><u style="left:50%"></u></span><span class="v">${v>0?'+':'−'}${fmt(Math.abs(v),2)}</span></div>`).join('')}
+{const rc=9,fc=15,bt=frBest(rc,fc),kb=FR.E.at(bt);$('#fr-th').value=bt;
+  V.fr_fpcut=pct(1-FR.P.fp[FR.kEq]/FR.fpR,0);V.fr_auc=FR.auc.toFixed(3);V.fr_rauc=FR.rauc.toFixed(3);V.fr_rrec=pct(FR.tpR/FR.nF,0);V.fr_orec=pct(FR.E.tp[kb]/FR.nF,0);V.fr_odol=pct(FR.E.ca[kb]/FR.fraudAmt,0);V.fr_bt='$'+fmt(bt);
+  V.fr_gain=money((frVal(FR.E,kb,rc,fc)-frRuleVal(rc,fc))*FR.SCALE);V.fr_pgain=money((frBestP(rc,fc)-frRuleVal(rc,fc))*FR.SCALE);V.fr_top=FR.m.w.map((w,j)=>[Math.abs(w),FN[j].toLowerCase()]).sort((a,b)=>b[0]-a[0]).slice(0,3).map(a=>a[1]).join(', ').replace(/, ([^,]*)$/,' and $1');
+  0;}
+['#fr-th','#fr-rc','#fr-fc'].forEach(s=>$(s).addEventListener('input',frUpdate));
+$('#fr-opt').addEventListener('click',()=>{$('#fr-th').value=frBest(num('#fr-rc'),num('#fr-fc'));frUpdate()});
+$$('#fr-form input,#fr-form select').forEach(e=>e.addEventListener('input',txUpdate));
+
+/* =================== 2 EMERGENCY DEPT =================== */
+const EDW=[3.2,2.6,2.1,1.8,1.6,1.7,2.4,3.6,5.4,7,7.8,8,7.8,7.6,7.4,7.4,7.5,7.6,7.4,7,6.4,5.6,4.6,3.8],EDS=EDW.reduce((a,b)=>a+b,0),EDCAP=60;
+function edSim(c){const r=rng(7),days=28,lam=EDW.map(w=>w/EDS*c.vol),lmax=Math.max(...lam),S=[];
+  const add=(n,s,e)=>{for(let i=0;i<n;i++)S.push({s,e,free:0})};add(c.day,8,16);add(c.eve,16,24);add(c.night,0,8);add(c.flex,c.fs,c.fs+8);
+  const nxt=(v,x)=>{const d=Math.floor(x/24),h=x-24*d;if(h>=v.s&&h<v.e)return x;if(h<v.s)return 24*d+v.s;return 24*(d+1)+v.s};
+  let t=0;const waits=[],byH=Array(24).fill(0),nH=Array(24).fill(0);let lw=0,n=0;
+  while(true){t+=-Math.log(r()||1e-9)/lmax;if(t>=days*24)break;const u=r(),svc=c.svc*Math.exp(.6*gs(r)-.18),pat=-300*Math.log(r()||1e-9);const h=Math.floor(t%24);if(u>=lam[h]/lmax)continue;
+    let bi=-1,bs=1e18;for(let i=0;i<S.length;i++){const s=nxt(S[i],Math.max(t,S[i].free));if(s<bs){bs=s;bi=i}}
+    const w=(bs-t)*60,keep=t>=48;if(keep)n++;
+    if(w>pat){if(keep){lw++;byH[h]+=pat;nH[h]++}continue}
+    S[bi].free=bs+svc/60;if(keep){waits.push(w);byH[h]+=w;nH[h]++}}
+  waits.sort((a,b)=>a-b);const q=p=>waits[Math.min(waits.length-1,Math.floor(p*waits.length))]||0;
+  return{p90:q(.9),med:q(.5),w1:waits.filter(w=>w<=60).length/n,lw:lw/n,byH:byH.map((v,i)=>nH[i]?v/nH[i]:0),obj:q(.9)*(1-lw/n)+lw/n*600,hrs:8*(c.day+c.eve+c.night+c.flex)}}
+const edCfg=()=>({day:num('#ed-d'),eve:num('#ed-e'),night:num('#ed-n'),flex:num('#ed-f'),fs:num('#ed-fs'),vol:num('#ed-v'),svc:num('#ed-s')});
+const ED0={day:4,eve:3,night:2,flex:0,fs:12,vol:170,svc:24};
+function edOpt(b){const hb=b.day+b.eve+b.night+b.flex;let best=null;
+  for(let d=1;d<=7;d++)for(let e=1;e<=7;e++)for(let n=1;n<=4;n++){const f=hb-d-e-n;if(f<0||f>3)continue;for(const fs of f?[9,10,11,12,13,14,15,16]:[12]){const c={...b,day:d,eve:e,night:n,flex:f,fs},s=edSim(c);if(!best||s.obj<best.s.obj)best={c,s}}}
+  return best}
+const edSet=c=>{$('#ed-d').value=c.day;$('#ed-e').value=c.eve;$('#ed-n').value=c.night;$('#ed-f').value=c.flex;$('#ed-fs').value=c.fs;$('#ed-v').value=c.vol;$('#ed-s').value=c.svc};
+const capBy=c=>Array.from({length:24},(_,h)=>((h>=8&&h<16)*c.day+(h>=16)*c.eve+(h<8)*c.night+(h>=c.fs&&h<c.fs+8)*c.flex)*EDCAP/c.svc);
+function edUpdate(){const c=edCfg();$('#ed-do').textContent=c.day;$('#ed-eo').textContent=c.eve;$('#ed-no').textContent=c.night;$('#ed-fo').textContent=c.flex;$('#ed-fso').textContent=String(c.fs).padStart(2,'0')+':00';$('#ed-vo').textContent=c.vol;$('#ed-so').textContent=c.svc+' min';
+  $('#ed-fs').disabled=!c.flex;
+  const s=edSim(c),b=edSim({...ED0,vol:c.vol,svc:c.svc});
+  $('#ed-hrs').textContent=`${s.hrs} physician hours a day (current schedule: ${b.hrs}).`;
+  kpis($('#ed-k'),[[mins(s.p90),'90th percentile wait to physician',1],[mins(s.med),'median wait'],[pct(s.w1,0),'seen within one hour'],[pct(s.lw,1),'left without being seen']]);
+  const hs=[...Array(24).keys()],arr=EDW.map(w=>w/EDS*c.vol);
+  chart($('#ed-fig1'),{x:hs,xd:[-.5,23.5],xt:[0,4,8,12,16,20],xf:v=>String(v).padStart(2,'0')+':00',series:[{y:arr,type:'bar'},{y:capBy(c),type:'step',c:'acc',name:'Capacity'}],yf:v=>fmt(v,0),alt:'Arrivals and capacity'});
+  chart($('#ed-fig2'),{x:hs,xd:[-.5,23.5],xt:[0,4,8,12,16,20],xf:v=>String(v).padStart(2,'0')+':00',series:[{y:b.byH,c:'q',dash:1,name:'Current'},{y:s.byH,c:'acc',name:'This plan'}],yf:v=>fmt(v,0)+' m',alt:'Wait by hour'})}
+['#ed-d','#ed-e','#ed-n','#ed-f','#ed-fs','#ed-v','#ed-s'].forEach(s=>$(s).addEventListener('input',edUpdate));
+$('#ed-base').addEventListener('click',()=>{const c=edCfg();edSet({...ED0,vol:c.vol,svc:c.svc});edUpdate()});
+$('#ed-optb').addEventListener('click',()=>{const c=edCfg(),o=edOpt(c);edSet(o.c);edUpdate()});
+const EDB=edSim(ED0),EDO=edOpt(ED0);
+V.ed_b90=mins(EDB.p90);V.ed_n90=mins(edSim({...ED0,night:3}).p90);V.ed_e90=mins(edSim({...ED0,eve:4}).p90);V.ed_o90=mins(EDO.s.p90);V.ed_ofs=String(EDO.c.fs).padStart(2,'0')+':00';V.ed_ohrs=EDO.s.hrs;V.ed_blw=pct(EDB.lw,1);V.ed_olw=pct(EDO.s.lw,1);V.ed_b1=pct(EDB.w1,0);V.ed_o1=pct(EDO.s.w1,0);
+0;
+const EDplan=`${EDO.c.day} day, ${EDO.c.eve} evening, ${EDO.c.night} night, ${EDO.c.flex} flex`;V.ed_plan=EDplan;
+
+/* =================== 3 MINING =================== */
+const MW=80,MH=50,MI=(()=>{const r=rng(23),N=MW*MH;
+  const vnoise=(cs,amp)=>{const gw=Math.ceil(MW/cs)+2,gh=Math.ceil(MH/cs)+2,g=Array.from({length:gw*gh},()=>gs(r));const out=new Float64Array(N);for(let y=0;y<MH;y++)for(let x=0;x<MW;x++){const fx=x/cs,fy=y/cs,ix=Math.floor(fx),iy=Math.floor(fy),tx=fx-ix,ty=fy-iy,sx=tx*tx*(3-2*tx),sy=ty*ty*(3-2*ty);const a=g[iy*gw+ix],b=g[iy*gw+ix+1],c=g[(iy+1)*gw+ix],d=g[(iy+1)*gw+ix+1];out[y*MW+x]=amp*((a*(1-sx)+b*sx)*(1-sy)+(c*(1-sx)+d*sx)*sy)}return out};
+  const green=new Float64Array(N),mag=vnoise(9,1),noise=vnoise(6,1);
+  for(let y=0;y<MH;y++)for(let x=0;x<MW;x++){const c=25+6*Math.sin(x/12),d=Math.abs(y-c);green[y*MW+x]=sig((9-d)*1.2)}
+  const blobs=Array.from({length:9},()=>[r()*MW,r()*MH,1+r()*1.5,4+r()*5]);
+  for(let y=0;y<MH;y++)for(let x=0;x<MW;x++)for(const[bx,by,a,s]of blobs)mag[y*MW+x]+=a*Math.exp(-((x-bx)**2+(y-by)**2)/(2*s*s));
+  const faults=[];{let p=[];for(let x=-2;x<=MW+2;x+=4)p.push([x,22+5*Math.sin(x/14+1)+gs(r)*.8]);faults.push(p);
+    faults.push([[10,2],[18,14],[24,23],[27,34],[30,48]]);faults.push([[52,48],[56,36],[60,26],[66,16],[70,4]]);faults.push([[34,24],[42,30],[50,33],[62,38]])}
+  const sd=(px,py,a,b)=>{const dx=b[0]-a[0],dy=b[1]-a[1],t=Math.max(0,Math.min(1,((px-a[0])*dx+(py-a[1])*dy)/(dx*dx+dy*dy)));return Math.hypot(px-a[0]-t*dx,py-a[1]-t*dy)};
+  const dist=new Float64Array(N);for(let y=0;y<MH;y++)for(let x=0;x<MW;x++){let m=1e9;for(const f of faults)for(let i=1;i<f.length;i++)m=Math.min(m,sd(x,y,f[i-1],f[i]));dist[y*MW+x]=m}
+  const mz=(()=>{let m=0,s=0;mag.forEach(v=>m+=v/N);mag.forEach(v=>s+=(v-m)**2/N);s=Math.sqrt(s);return mag.map(v=>(v-m)/s)})();
+  const tl=new Float64Array(N);for(let i=0;i<N;i++)tl[i]=-9+3.1*green[i]+3.6*Math.exp(-dist[i]/1.8)+.7*mz[i];
+  const dep=[];const cand=[...Array(N).keys()].map(i=>[i,Math.exp(tl[i])*(-Math.log(r()||1e-9))**-1]).sort((a,b)=>b[1]-a[1]);
+  for(const[i]of cand){if(dep.length>=36)break;const x=i%MW,y=Math.floor(i/MW);if(x<2||y<2||x>MW-3||y>MH-3)continue;if(dep.some(d=>Math.max(Math.abs(d[0]-x),Math.abs(d[1]-y))<3))continue;dep.push([x,y])}
+  const DX=3,DY=1.5,till=new Float64Array(N);for(let y=0;y<MH;y++)for(let x=0;x<MW;x++){let v=.7*noise[y*MW+x];for(const[dx,dy]of dep)v+=2.4*Math.exp(-((x-dx-DX)**2+(y-dy-DY)**2)/(2*2.2*2.2));till[y*MW+x]=v}
+  const cov=vnoise(8,1),sampled=new Uint8Array(N);for(let i=0;i<N;i++)sampled[i]=cov[i]>-.35?1:0;for(let i=0;i<N;i++)if(!sampled[i])till[i]=0;
+  const tsrc=new Float64Array(N);for(let y=0;y<MH;y++)for(let x=0;x<MW;x++){const sx=Math.min(MW-1,Math.max(0,Math.round(x+DX))),sy=Math.min(MH-1,Math.max(0,Math.round(y+DY)));tsrc[y*MW+x]=till[sy*MW+sx]}
+  const order=dep.map((d,i)=>[i,r()]).sort((a,b)=>a[1]-b[1]).map(a=>a[0]),known=order.slice(0,22).map(i=>dep[i]),hidden=order.slice(22).map(i=>dep[i]);
+  const lab=new Uint8Array(N);for(const[x,y]of known)lab[y*MW+x]=1;
+  const near=new Uint8Array(N);for(const[hx,hy]of hidden)for(let y=hy-1;y<=hy+1;y++)for(let x=hx-1;x<=hx+1;x++)near[y*MW+x]=1;
+  const feats=gc=>{const t=gc?tsrc:till,out=[];for(let i=0;i<N;i++)out.push([Math.exp(-dist[i]/3),mz[i],t[i],green[i]]);return out};
+  return{N,dist,green,mz,till,tsrc,sampled,faults,known,hidden,lab,near,feats,F:{1:feats(true),0:feats(false)}}})();
+MI.fit={1:fitLR(MI.F[1],[...MI.lab],.002),0:fitLR(MI.F[0],[...MI.lab],.002)};
+const miScore=(gc,w)=>{const m=MI.fit[gc],F=MI.F[gc];return F.map(x=>{let s=m.b;for(let j=0;j<4;j++)s+=w[j]*(x[j]-m.mu[j])/m.sd[j];return s})};
+const miCurve=s=>{const ord=[...s.keys()].sort((a,b)=>s[b]-s[a]),hid=MI.hidden.map(([x,y])=>y*MW+x),rank=new Map(ord.map((c,i)=>[c,i]));const rk=hid.map(c=>rank.get(c)).sort((a,b)=>a-b);const xs=[],ys=[];for(let k=0;k<=100;k++){const lim=k/100*MI.N;xs.push(k);ys.push(100*rk.filter(v=>v<lim).length/rk.length)}return{xs,ys,ord,top10:rk.filter(v=>v<MI.N*.1).length/rk.length}};
+const miDrill=(ord,s,n)=>{const ch=[];for(const c of ord){if(ch.length>=n)break;const x=c%MW,y=Math.floor(c/MW);if(MI.known.some(([a,b])=>Math.max(Math.abs(a-x),Math.abs(b-y))<3))continue;if(ch.some(([a,b])=>Math.max(Math.abs(a-x),Math.abs(b-y))<3))continue;ch.push([x,y,c])}return ch};
+const miW=()=>[0,1,2,3].map(j=>num('#mi-w'+j));
+const miSetW=gc=>MI.fit[gc].w.forEach((v,j)=>{$('#mi-w'+j).value=Math.max(-1,Math.min(4,v)).toFixed(1)});
+const nearDensity=MI.near.reduce((a,b)=>a+b,0)/MI.N;
+let miLast=null;
+function miUpdate(){const gc=+$('#mi-gc').checked,w=miW();w.forEach((v,j)=>$('#mi-w'+j+'o').textContent=v.toFixed(1));
+  const n=num('#mi-n'),cost=num('#mi-c');$('#mi-no').textContent=n;
+  const s=miScore(gc,w),cv=miCurve(s),ch=miDrill(cv.ord,s,n);
+  const hit=ch.filter(c=>MI.near[c[2]]).length,rnd=n*nearDensity;
+  miLast={s,ch};
+  kpis($('#mi-k'),[[pct(cv.top10,0),'of hidden deposits in the top 10% of area',1],[fmt(hit),'hidden deposits hit by the program'],[fmt(rnd,1),'expected from untargeted drilling'],[hit?money(n*cost/hit):'none','drilling cost per discovery']]);
+  chart($('#mi-fig'),{x:cv.xs,xd:[0,100],ymin:0,ymax:100,series:[{y:cv.xs,c:'q',dash:1},{y:cv.ys,c:'acc',name:'Model'}],mark:{x:10,y:cv.ys[10],label:pct(cv.top10,0)+' at 10% of area'},xf:v=>v+'%',yf:v=>v+'%',xlab:'Share of area explored, best first',alt:'Success-rate curve'});
+  miDraw()}
+function miDraw(){if(!miLast)return;const cv=$('#mi-map'),box=cv.parentElement,W=box.clientWidth,H=box.clientHeight;if(!W)return;const dpr=devicePixelRatio||1;cv.width=W*dpr;cv.height=H*dpr;const g=cv.getContext('2d');g.scale(dpr,dpr);
+  const st=getComputedStyle(document.body),ink=st.color,bg=st.backgroundColor;const dark=document.documentElement.dataset.theme==='dark'||(document.documentElement.dataset.theme!=='light'&&matchMedia('(prefers-color-scheme: dark)').matches);
+  const stops=dark?[[28,33,37],[70,80,88],[150,160,168],[232,37,26]]:[[241,243,245],[154,166,174],[58,66,72],[232,37,26]];
+  const s=miLast.s,sorted=[...s].sort((a,b)=>a-b),q=v=>{let lo=0,hi=sorted.length;while(lo<hi){const m=(lo+hi)>>1;if(sorted[m]<v)lo=m+1;else hi=m}return lo/sorted.length};
+  const cw=W/MW,chh=H/MH;
+  for(let y=0;y<MH;y++)for(let x=0;x<MW;x++){let t=q(s[y*MW+x]);t=t**3;const f=t*3,i=Math.min(2,Math.floor(f)),u=f-i,a=stops[i],b=stops[i+1];g.fillStyle=`rgb(${a.map((v,k)=>Math.round(v+(b[k]-v)*u)).join(',')})`;g.fillRect(x*cw,y*chh,cw+.6,chh+.6)}
+  g.strokeStyle=ink;g.lineWidth=1.6;for(const f of MI.faults){g.beginPath();f.forEach(([x,y],i)=>g[i?'lineTo':'moveTo']((x+.5)*cw,(y+.5)*chh));g.stroke()}
+  g.lineWidth=2;for(const[x,y]of miLast.ch.map(c=>c)){const cx=(x+.5)*cw,cy=(y+.5)*chh,r=Math.max(3,cw*.6);g.strokeStyle=bg;g.lineWidth=4;g.beginPath();g.moveTo(cx-r,cy);g.lineTo(cx+r,cy);g.moveTo(cx,cy-r);g.lineTo(cx,cy+r);g.stroke();g.strokeStyle=ink;g.lineWidth=2;g.stroke()}
+  const tri=Math.max(5,cw*1.1);for(const[x,y]of MI.known){const cx=(x+.5)*cw,cy=(y+.5)*chh;g.fillStyle=ink;g.strokeStyle=bg;g.lineWidth=1.5;g.beginPath();g.moveTo(cx,cy-tri);g.lineTo(cx+tri,cy+tri*.8);g.lineTo(cx-tri,cy+tri*.8);g.closePath();g.fill();g.stroke()}
+  if($('#mi-rev').checked)for(const[x,y]of MI.hidden){g.strokeStyle='#e8251a';g.lineWidth=2.5;g.beginPath();g.arc((x+.5)*cw,(y+.5)*chh,Math.max(5,cw*1.1),0,7);g.stroke()}}
+const miRO=new ResizeObserver(miDraw);miRO.observe($('.mapbox'));
+miSetW(1);
+[0,1,2,3].forEach(j=>$('#mi-w'+j).addEventListener('input',miUpdate));
+['#mi-n','#mi-c'].forEach(s=>$(s).addEventListener('input',miUpdate));
+$('#mi-gc').addEventListener('change',()=>{miSetW(+$('#mi-gc').checked);miUpdate()});
+$('#mi-fit').addEventListener('click',()=>{miSetW(+$('#mi-gc').checked);miUpdate()});
+$('#mi-rev').addEventListener('change',miDraw);
+{const rw=gc=>MI.fit[gc].w.map(v=>+Math.max(-1,Math.min(4,v)).toFixed(1)),c1=miCurve(miScore(1,rw(1))),c0=miCurve(miScore(0,rw(0))),s=miScore(1,rw(1)),ch=miDrill(c1.ord,s,30);
+  V.mi_top10=pct(c1.top10,0);V.mi_raw10=pct(c0.top10,0);V.mi_n=30;V.mi_rand=fmt(30*nearDensity,1);V.mi_hit=String(ch.filter(c=>MI.near[c[2]]).length);V.mi_curve=c1;
+  0}
+
+/* =================== 4 SECURITY =================== */
+const SO=(()=>{const r=rng(31),U=500,D=21,roles=[['staff',.8,8,.03,.06,120,.7,0,.002],['dev',.12,14,.05,.2,600,1,.3,.002],['admin',.05,20,.03,.25,300,.8,6,.002],['exec',.03,6,.03,.15,90,.7,0,.03]];
+  const depts={staff:['Claims','Finance','Underwriting','HR','Customer care'],dev:['Engineering'],admin:['IT operations'],exec:['Executive']};
+  const users=[];for(let u=0;u<U;u++){let x=r(),k=0;while(x>roles[k][1]){x-=roles[k][1];k++}const R=roles[k];const dl=depts[R[0]];users.push({id:'u-'+String(1000+u),role:R[0],dept:dl[Math.floor(r()*dl.length)],R,lam:R[2]*(.6+.8*r()),mb:R[5]*Math.exp(.4*gs(r))})}
+  const days=users.map(us=>Array.from({length:D},()=>{const R=us.R,lg=pois(r,us.lam);return{lg,fl:pois(r,us.lam*R[3])+(r()<.01?pois(r,8):0),off:Math.min(lg,pois(r,lg*R[4])),mb:us.mb*Math.exp(R[6]*gs(r)),pv:pois(r,R[7]),nc:+(r()<R[8]),inc:null}}));
+  const pick=()=>{let u;do u=Math.floor(r()*U);while(users[u].role==='admin');return u};
+  const plan=[['Password spray','T1110.003'],['Password spray','T1110.003'],['Password spray','T1110.003'],['Stolen credentials','T1078'],['Stolen credentials','T1078'],['Stolen credentials','T1078'],['Data exfiltration','T1567'],['Data exfiltration','T1567'],['Slow exfiltration','T1567'],['Privilege escalation','T1098'],['Privilege escalation','T1098'],['Stolen credentials and exfiltration','T1078, T1567']];
+  plan.forEach(([n,t],i)=>{const u=pick(),d=14+Math.floor(r()*7),e=days[u][d];e.inc=[n,t];
+    if(n==='Password spray')e.fl+=40+pois(r,20);
+    else if(n==='Stolen credentials'){e.nc=1;e.lg+=10;e.off=Math.round(e.lg*.8)}
+    else if(n==='Data exfiltration'){e.mb*=15+10*r();e.off+=5;e.lg+=5}
+    else if(n==='Slow exfiltration'){e.mb*=4.5}
+    else if(n==='Privilege escalation')e.pv+=12+pois(r,6);
+    else{e.nc=1;e.mb*=8;e.off=e.lg}});
+  const med=a=>{const s=[...a].sort((x,y)=>x-y),m=s.length>>1;return s.length%2?s[m]:(s[m-1]+s[m])/2};
+  const keys=['lg','fl','off','mb','pv'],floor=[2,1.5,1.5,.3,1],wt=[.4,1,.8,2.5,1];
+  const scored=[];users.forEach((us,ui)=>{const base=days[ui].slice(0,14),bl=keys.map(k=>base.map(e=>k==='mb'?Math.log(e.mb):e[k])),md=bl.map(med),mad=bl.map((a,j)=>med(a.map(v=>Math.abs(v-md[j]))));
+    for(let d=14;d<D;d++){const e=days[ui][d],xs=keys.map(k=>k==='mb'?Math.log(e.mb):e[k]),z=xs.map((v,j)=>Math.min(12,Math.max(0,(v-md[j])/(1.4826*mad[j]+floor[j]))));
+      const s=z.reduce((a,v,j)=>a+v*wt[j],0)+e.nc*(us.role==='exec'?3:8),score=100*(1-Math.exp(-s/8));
+      const rule=e.fl>=20||e.nc||e.mb>=4000||e.pv>=5;
+      const why=z.map((v,j)=>[v*wt[j],j]).filter(a=>a[0]>1).sort((a,b)=>b[0]-a[0]).slice(0,2).map(([,j])=>j===3?`${fmt(e.mb,0)} MB downloaded, usual ${fmt(Math.exp(md[3]),0)}`:j===0?`${e.lg} sign-ins, usual ${fmt(md[0],0)}`:j===1?`${e.fl} failed sign-ins, usual ${fmt(md[1],0)}`:j===2?`${e.off} off-hours sign-ins, usual ${fmt(md[2],0)}`:`${e.pv} privileged actions, usual ${fmt(md[4],0)}`);
+      if(e.nc)why.unshift('sign-in from a new country');
+      const tech=e.inc?e.inc[1]:z[1]>3?'T1110':e.nc?'T1078':z[3]>3?'T1567':z[4]>3?'T1098':'T1078';
+      scored.push({u:us,d,score,rule,why,inc:e.inc,tech,e})}});
+  return{scored,nInc:plan.length}})();
+function soStats(th,m){const S=SO.scored,u=S.filter(s=>s.score>=th),rr=S.filter(s=>s.rule);
+  const f=a=>({n:a.length,c:a.filter(s=>s.inc).length,h:a.length*m/60});return{u:f(u),r:f(rr),ul:u}}
+function soUpdate(){const th=num('#so-th'),m=Math.max(1,num('#so-m'));$('#so-tho').textContent=th;const st=soStats(th,m);
+  kpis($('#so-k'),[[fmt(st.u.n),'alerts this week, rules raise '+fmt(st.r.n),1],[`${st.u.c} of ${SO.nInc}`,'planted attacks caught'],[pct(st.u.n?st.u.c/st.u.n:0,0),'of alerts are real attacks'],[fmt(st.u.h,0)+' h','analyst triage time']]);
+  $('#so-cmp').innerHTML=`<thead><tr><th></th><th class="r">Rules</th><th class="r">Baselines</th></tr></thead><tbody><tr><td>Alerts a week</td><td class="r">${fmt(st.r.n)}</td><td class="r">${fmt(st.u.n)}</td></tr><tr><td>Attacks caught</td><td class="r">${st.r.c}</td><td class="r">${st.u.c}</td></tr><tr><td>Analyst hours</td><td class="r">${fmt(st.r.h,0)}</td><td class="r">${fmt(st.u.h,0)}</td></tr></tbody>`;
+  const top=[...st.ul].sort((a,b)=>b.score-a.score).slice(0,10);
+  $('#so-q').innerHTML=`<thead><tr><th>Account</th><th class="r">Score</th><th>Why</th><th>Technique</th><th>Verdict</th></tr></thead><tbody>${top.map(s=>`<tr><td><b>${esc(s.u.id)}</b><br><span class="small mute">${esc(s.u.dept)}, day ${s.d+1}</span></td><td class="r">${fmt(s.score,0)}</td><td class="small">${s.why.map(esc).join('; ')||'combined small deviations'}</td><td><span class="tag${s.inc?' t':''}">${esc(s.tech)}</span></td><td class="small">${s.inc?'<b class="fail">'+esc(s.inc[0])+'</b>':'Benign'}</td></tr>`).join('')||'<tr><td colspan="5">No alerts above this threshold.</td></tr>'}</tbody>`}
+$('#so-th').addEventListener('input',soUpdate);$('#so-m').addEventListener('input',soUpdate);
+{const st=soStats(64,25);V.so_ra=fmt(st.r.n);V.so_ua=fmt(st.u.n);V.so_rc=st.r.c;V.so_uc=st.u.c;V.so_rh=fmt(st.r.h,0);V.so_uh=fmt(st.u.h,0);
+  0}
+let soPaused=matchMedia('(prefers-reduced-motion: reduce)').matches,soI=0;const soFeedR=rng(5),feed=$('#so-feed');
+const soLine=()=>{const s=SO.scored[Math.floor(soFeedR()*SO.scored.length)],e=s.e,hit=s.score>=num('#so-th');const d=document.createElement('div');if(hit)d.className='x';
+  d.textContent=`${String(8+Math.floor(soFeedR()*12)).padStart(2,'0')}:${String(Math.floor(soFeedR()*60)).padStart(2,'0')} ${s.u.id} ${e.nc?'XX':'CA'} f${e.fl} ${fmt(e.mb,0)}MB s${fmt(s.score,0)}${hit?' ALERT':''}`;feed.prepend(d);while(feed.children.length>14)feed.lastChild.remove()};
+for(let i=0;i<14;i++)soLine();
+setInterval(()=>{if(!soPaused&&$('#soc-ueba').classList.contains('on'))soLine()},900);
+$('#so-pause').textContent=soPaused?'Resume feed':'Pause feed';
+$('#so-pause').addEventListener('click',()=>{soPaused=!soPaused;$('#so-pause').textContent=soPaused?'Resume feed':'Pause feed'});
+
+/* =================== 5 CONSULTING =================== */
+const CO=(()=>{const r=rng(41),cities=[['Toronto',.4,.01],['Montréal',.2,-.01],['Vancouver',.15,0],['Calgary',.12,-.03],['Ottawa',.13,.03]],
+  pr=[['Data and AI',.18,.84,.93],['Cloud and platform',.2,.8,.91],['Cybersecurity',.14,.81,.95],['SAP and ERP',.18,.63,.84],['App modernization',.18,.66,.86],['Strategy and change',.12,.71,.89]],
+  lv=[['Analyst',.22,135,52],['Consultant',.3,175,68],['Senior consultant',.25,215,88],['Manager',.15,265,115],['Director',.08,325,150]];
+  const pk=a=>{let x=r(),k=0;while(k<a.length-1&&x>a[k][1]){x-=a[k][1];k++}return a[k]};
+  const ppl=[];for(let i=0;i<280;i++){const c=pk(cities),p=pk(pr),l=pk(lv);ppl.push({city:c[0],prac:p[0],lvl:l[0],rate:l[2],cost:l[3],u:Math.min(.98,Math.max(.2,p[2]+c[2]+.08*gs(r))),re:Math.min(1,Math.max(.7,p[3]+.03*gs(r)))})}
+  return{ppl,cities:cities.map(c=>c[0]),pracs:pr.map(p=>p[0])}})();
+const HRS=1800,agg=a=>{let av=0,bh=0,rev=0,std=0,cost=0;for(const p of a){av+=HRS;bh+=HRS*p.u;rev+=HRS*p.u*p.rate*p.re;std+=HRS*p.u*p.rate;cost+=HRS*p.cost}return{n:a.length,u:av?bh/av:0,re:std?rev/std:0,rev,cost,gm:rev?(rev-cost)/rev:0,leak:std-rev}};
+const coWhat=(a,k,rp)=>{const low=a.filter(p=>p.prac==='SAP and ERP'||p.prac==='App modernization').sort((x,y)=>x.u-y.u).slice(0,k);
+  let d=0;for(const p of low)d+=HRS*((.82-.06)*p.rate*.92-p.u*p.rate*p.re);d-=low.length*12000;
+  let d2=0;for(const p of a)if(['SAP and ERP','App modernization','Strategy and change'].includes(p.prac))d2+=HRS*p.u*p.rate*Math.min(rp/100,1-p.re);return{d,d2,k:low.length}};
+$('#co-city').innerHTML=['All cities',...CO.cities].map(c=>`<option>${esc(c)}</option>`).join('');
+$('#co-prac').innerHTML=['All practices',...CO.pracs].map(c=>`<option>${esc(c)}</option>`).join('');
+function coUpdate(){const city=$('#co-city').value,prac=$('#co-prac').value,t=num('#co-t'),k=num('#co-k'),rp=num('#co-r');
+  $('#co-to').textContent=pct(t,0);$('#co-ko').textContent=k;$('#co-ro').textContent=fmt(rp,1)+' pts';
+  const sel=CO.ppl.filter(p=>(city==='All cities'||p.city===city)&&(prac==='All practices'||p.prac===prac)),A=agg(sel);
+  const gap=sel.reduce((s,p)=>s+Math.max(0,t-p.u)*HRS*p.rate*p.re,0);
+  kpis($('#co-k1'),[[fmt(A.n),'consultants'],[pct(A.u,1),'billable utilization',A.u<t],[pct(A.re,1),'rate realization'],[money(A.rev),'annual billed revenue'],[pct(A.gm,1),'gross margin'],[money(gap),'revenue lost below target',1]]);
+  const byP=CO.pracs.map(p=>[p,agg(sel.filter(x=>x.prac===p))]).filter(([,a])=>a.n);
+  $('#co-rows').innerHTML=byP.map(([p,a])=>`<div class="row"><span>${esc(p)}</span><span class="tr"><b class="${a.u<t?'a':''}" style="width:${a.u*100}%"></b><u style="left:${t*100}%"></u></span><span class="v">${pct(a.u,0)}</span></div>`).join('')||'<p class="small">No consultants match these filters.</p>';
+  const cs=city==='All cities'?CO.cities:[city];
+  $('#co-heat').innerHTML=`<thead><tr><th>Practice</th>${cs.map(c=>`<th class="r">${esc(c)}</th>`).join('')}</tr></thead><tbody>${CO.pracs.filter(p=>prac==='All practices'||p===prac).map(p=>`<tr><td>${esc(p)}</td>${cs.map(c=>{const a=agg(CO.ppl.filter(x=>x.prac===p&&x.city===c));return`<td class="r${a.n&&a.u<t?' fail':''}">${a.n?pct(a.u,0):'–'}</td>`}).join('')}</tr>`).join('')}</tbody>`;
+  const w=coWhat(sel,k,rp);
+  kpis($('#co-w'),[[money(w.d+w.d2),'year-one value of both levers',1],[money(w.d),`from reskilling ${w.k} people`],[money(w.d2),'from realization']])}
+['#co-city','#co-prac','#co-t','#co-k','#co-r'].forEach(s=>$(s).addEventListener('input',coUpdate));
+{const A=agg(CO.ppl),w=coWhat(CO.ppl,12,3);V.co_u=pct(A.u,0);V.co_leak=money(A.leak);V.co_what=money(w.d+w.d2);
+  0}
+
+/* =================== 6 TELECOM =================== */
+const ncdf=z=>{const t=1/(1+.2316419*Math.abs(z)),d=.3989423*Math.exp(-z*z/2),p=d*t*(.3193815+t*(-.3565638+t*(1.781478+t*(-1.821256+t*1.330274))));return z>0?1-p:p};
+const TE=(()=>{const r=rng(53),seg=[['Out of contract',.3,.09,.032],['Contract ends within 60 days',.2,.07,.024],['In contract',.35,.025,.002],['Tenure over 5 years',.15,.03,0]],n=15000;
+  const binom=(k,p)=>{let x=0;for(let i=0;i<k;i++)if(r()<p)x++;return x};
+  const rows=seg.map(([nm,sh,b,e])=>{const nc=Math.round(n*sh),nt=Math.round(n*sh);return{nm,sh,nc,nt,xc:binom(nc,b),xt:binom(nt,b-e)}});
+  return{rows,nc:rows.reduce((a,s)=>a+s.nc,0),nt:rows.reduce((a,s)=>a+s.nt,0),xc:rows.reduce((a,s)=>a+s.xc,0),xt:rows.reduce((a,s)=>a+s.xt,0),POP:1200000,MARGIN:.55}})();
+$('#ab-nc').value=TE.nc;$('#ab-xc').value=TE.xc;$('#ab-nt').value=TE.nt;$('#ab-xt').value=TE.xt;
+const teVal=()=>{const arpu=num('#ab-arpu'),mo=num('#ab-mo'),cost=num('#ab-cost'),save=arpu*TE.MARGIN*mo;
+  const seg=TE.rows.map(s=>{const pc=s.xc/s.nc,pt=s.xt/s.nt,d=pc-pt,se=Math.sqrt(pc*(1-pc)/s.nc+pt*(1-pt)/s.nt),vpc=d*save-cost;return{...s,pc,pt,d,se,vpc,pop:TE.POP*s.sh}});
+  return{seg,blank:seg.reduce((a,s)=>a+s.vpc*s.pop,0),targ:seg.reduce((a,s)=>a+Math.max(0,s.vpc)*s.pop,0)}};
+function abUpdate(){const nc=Math.max(1,num('#ab-nc')),xc=Math.min(nc,Math.max(0,num('#ab-xc'))),nt=Math.max(1,num('#ab-nt')),xt=Math.min(nt,Math.max(0,num('#ab-xt')));
+  const pc=xc/nc,pt=xt/nt,d=pc-pt,pp=(xc+xt)/(nc+nt),z=d/Math.sqrt(pp*(1-pp)*(1/nc+1/nt)||1),p=2*(1-ncdf(Math.abs(z))),se=Math.sqrt(pc*(1-pc)/nc+pt*(1-pt)/nt),pw=ncdf(Math.abs(d)/(se||1)-1.96);
+  kpis($('#ab-k'),[[pct(pc,2),'90-day churn, control'],[pct(pt,2),'90-day churn, with offer',1],[pct(d/(pc||1),0),'relative churn reduction'],[p<1e-4?'< 0.0001':p.toFixed(4),'p-value, two-sided z test'],[`${fmt(d*100,2)} ± ${fmt(1.96*se*100,2)}`,'points of churn avoided, 95% interval'],[pct(pw,0),'power at the observed effect']]);
+  const v=teVal();
+  $('#ab-seg').innerHTML=`<thead><tr><th>Segment</th><th class="r">Control</th><th class="r">Offer</th><th class="r">Reduction, pts</th><th class="r">Value per customer</th><th class="r">At 1.2M scale</th></tr></thead><tbody>${v.seg.map(s=>`<tr><td>${esc(s.nm)}</td><td class="r">${pct(s.pc,1)}</td><td class="r">${pct(s.pt,1)}</td><td class="r">${fmt(s.d*100,1)} ± ${fmt(1.96*s.se*100,1)}</td><td class="r ${s.vpc>0?'pass':'fail'}">${s.vpc<0?'−':''}$${fmt(Math.abs(s.vpc),2)}</td><td class="r">${money(s.vpc*s.pop)}</td></tr>`).join('')}<tr><td><b>Offer to everyone</b></td><td></td><td></td><td></td><td></td><td class="r"><b class="${v.blank>0?'pass':'fail'}">${money(v.blank)}</b></td></tr><tr><td><b>Offer to positive segments only</b></td><td></td><td></td><td></td><td></td><td class="r"><b class="pass">${money(v.targ)}</b></td></tr></tbody>`}
+$$('#ab-nc,#ab-xc,#ab-nt,#ab-xt,#ab-arpu,#ab-mo,#ab-cost').forEach(e=>e.addEventListener('input',abUpdate));
+{const v=teVal(),pc=TE.xc/TE.nc,pt=TE.xt/TE.nt;V.te_blank=money(Math.abs(v.blank));V.te_targ=money(v.targ);V.te_cc=pct(pc,1);V.te_ct=pct(pt,1);
+  0}
+const PIPE=[['Sources','CRM, billing, network events, app'],['Ingest','Kafka, Auto Loader, Airflow'],['Bronze','Raw Delta, append-only'],['Silver','Typed, deduplicated, plan history'],['Gold','Customer 360, churn features'],['Serve','Power BI, feature store']];
+$('#te-pipe').innerHTML=PIPE.map(([a,b],i)=>`<div class="stn" id="stn${i}"><b>${a}</b>${b}</div>`).join('');
+let runs=0,running=false;
+const dqRows=(drift,r)=>[['Bronze','CRM account changes','Row count within ±20% of 7-day mean',fmt(52000*(1+.06*gs(r))),true],['Bronze','Network event records','Freshness under 2 hours',fmt(118e6*(1+.03*gs(r))),true],['Bronze','Billing invoices','Schema matches contract',fmt(410000*(1+.04*gs(r))),!drift],['Silver','Accounts','Duplicate account IDs removed',pct(.004+.002*r(),2),true],['Silver','Accounts','Null rate in province and plan under 0.5%',pct(.0011+.001*r(),2),true],['Gold','customer_360','Row count reconciles to billing within 0.1%',drift?'last good partition':pct(.0004*r(),2),true]];
+function teRun(){if(running)return;running=true;runs++;const drift=$('#te-drift').checked,r=rng(100+runs),rows=dqRows(drift,r),red=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  $$('.stn').forEach(s=>s.className='stn');$('#te-dq').innerHTML='';$('#te-stat').textContent='Running…';
+  const show=()=>{$('#te-dq').innerHTML=`<thead><tr><th>Layer</th><th>Table</th><th>Check</th><th class="r">Value</th><th>Result</th></tr></thead><tbody>${rows.map(([l,t,c,v,ok])=>`<tr><td>${l}</td><td>${t}</td><td>${c}</td><td class="r">${v}</td><td class="${ok?'pass':'fail'}">${ok?'Pass':'Quarantined'}</td></tr>`).join('')}</tbody>`;
+    $('#te-stat').innerHTML=drift?'<b class="fail">Billing batch quarantined.</b> Gold kept the last good partition; on-call paged with the schema diff. Dashboards stay correct.':`<b class="pass">Run ${runs} succeeded.</b> All gates passed; gold published.`;running=false};
+  let i=0;const step=()=>{if(i>0)$('#stn'+(i-1)).className='stn '+(drift&&(i-1)===3?'warn':'done');if(i>=PIPE.length){show();return}$('#stn'+i).className='stn run';i++;setTimeout(step,red?0:420)};step()}
+$('#te-run').addEventListener('click',teRun);
+
+/* =================== HOME =================== */
+/* Edit these to make the site yours */
+const CONFIG={name:'Shivam Joshi',city:'Toronto',email:'shivamsj312@gmail.com',linkedin:'https://www.linkedin.com/in/shivamjoshi0312/',linkedinText:'linkedin.com/in/shivamjoshi0312',github:'https://github.com/Shivam3090',githubText:'github.com/Shivam3090',
+  resume:'resume.pdf',   /* put your résumé PDF next to index.html with this name */
+  photo:'photo.jpg',     /* put a portrait next to index.html with this name; initials show until then */
+  availHire:'Open to data analyst, BI analyst and data scientist roles in Canada',availProj:'Taking on freelance analytics and dashboard projects'};
+$$('.cfg-name').forEach(e=>e.textContent=CONFIG.name);$$('.cfg-city').forEach(e=>e.textContent=CONFIG.city);
+$$('.cfg-email').forEach(e=>{e.textContent=CONFIG.email;e.href='mailto:'+CONFIG.email});
+$$('.cfg-li').forEach(e=>{e.textContent=CONFIG.linkedinText;e.href=CONFIG.linkedin});$$('.cfg-gh').forEach(e=>{e.textContent=CONFIG.githubText;e.href=CONFIG.github});
+$$('.cfg-li-icon').forEach(e=>e.href=CONFIG.linkedin);$$('.cfg-gh-icon').forEach(e=>e.href=CONFIG.github);$$('.cfg-mail-icon').forEach(e=>e.href='mailto:'+CONFIG.email);
+$$('.cfg-cv').forEach(e=>e.href=CONFIG.resume);
+{const im=$('#photo'),ph=im.parentElement;im.addEventListener('load',()=>ph.classList.add('has'));im.addEventListener('error',()=>ph.classList.remove('has'));im.src=CONFIG.photo}
+
+const WORK=[
+ {id:'banking-fraud',feat:1,repo:'Card_Fraud_Cost_Model',ind:'Banking',city:'Toronto',t:'Card fraud alerts ranked by dollars at risk',n:'+28%',tone:'pos',l:'more net value than the rules engine, with fewer alerts',
+  p:'Rules flagged too many good customers and still missed fraud.',r:'Rank alerts by expected loss, with the line set from the bank’s own costs.',
+  cmp:['Net value on 18,000 test transactions',[['Rules engine',25880,'$25,880','q'],['Expected-loss model',33046,'$33,046','pos']]],
+  disc:['Data science','ML engineering','Statistics'],tools:['Python','scikit-learn','FastAPI','Docker','pytest'],x:46,y:62,lf:0},
+ {id:'consulting-margin',feat:1,repo:'Consulting_Utilization_BI',ind:'IT consulting',city:'Ottawa',t:'Utilization and margin dashboard',n:'$3.9M',tone:'pos',l:'a year of margin found in idle hours and Public Sector discounts',
+  p:'A 36.5% margin, and no one could say where the rest went.',r:'Redeploy two under-used practices and cap Public Sector discounts at 10%.',
+  cmp:['Value a year, at full capture',[['Idle hours in two practices',3.16,'$3.16M','pos'],['Public Sector discount cap',.72,'$0.72M','pos']]],
+  disc:['Analytics and BI','Data engineering'],tools:['SQL','dbt','DuckDB','Power BI','Python'],x:72,y:44,lf:1},
+ {id:'ed-flow',feat:1,repo:'ED_Flow_Simulation',ind:'Healthcare',city:'Hamilton',t:'Emergency department shift planning',n:'$642K',tone:'pos',l:'a year avoided: re-timed shifts nearly match a new physician',
+  p:'Long afternoon waits, and a request to hire a fourth physician.',r:'Pilot re-timed shifts with the same 72 hours before hiring.',
+  cmp:['90th-percentile wait to see a physician',[['Current schedule',1.63,'1.63 h','q'],['Re-timed shifts, $0',.78,'0.78 h','pos']]],
+  disc:['Statistics','Data science'],tools:['Python','SimPy','SciPy','pytest'],x:34,y:86,lf:0},
+ {id:'telecom-churn',repo:'Telecom_Churn_AB_Test',ind:'Telecom',city:'Montréal',t:'Retention offer A/B test',n:'−$1.2M',tone:'neg',l:'lost per 100,000 customers if the “winning” offer went to everyone',
+  p:'Churn fell in the test, so the plan was to offer it to everyone.',r:'Offer it only to new month-to-month customers: +$0.54M per 100,000.',
+  cmp:['Value per 100,000 customers',[['Offer to everyone',-1.21,'−$1.21M','neg'],['New month-to-month only',.54,'+$0.54M','pos']]],
+  disc:['Statistics','Data engineering','Analytics and BI'],tools:['Python','SQL','DuckDB','SciPy','pytest'],x:90,y:28,lf:1},
+ {id:'soc-ueba',repo:'SOC_UEBA_Detection',ind:'IT security',city:'Waterloo',t:'Security alert triage',n:'336 → 20',tone:'pos',l:'alerts a day, with all 14 red-team attacks caught',
+  p:'Fixed rules buried real attacks under 336 alerts a day.',r:'Score each person against their own normal behaviour.',
+  cmp:['Alerts a day',[['Fixed rules',336.5,'336','neg'],['Behaviour baselines',20.4,'20','pos']]],
+  disc:['Data science','Statistics'],tools:['Python','pandas','NumPy','pytest'],x:12,y:60,lf:0},
+ {id:'mineral-targets',repo:'Mineral_Prospectivity',ind:'Mining',city:'Timmins',t:'Gold exploration drill targeting',n:'7 vs 2',tone:'pos',l:'discoveries from the same 20 drill targets, after correcting for glaciers',
+  p:'Soil gold anomalies pointed at empty ground.',r:'Shift the soil data 3.5 km back up-ice before targeting.',
+  cmp:['Discoveries from 20 targets',[['Soil data as sampled',2,'2','q'],['Moved back up-ice',7,'7','pos']]],
+  disc:['Data science','Statistics'],tools:['Python','NumPy','SciPy','scikit-learn','pytest'],x:38,y:12,lf:0}];
+const GHB='https://github.com/Shivam3090/';
+const bars=([cap,rows])=>{const m=Math.max(...rows.map(r=>Math.abs(r[1])));return `<div class="cmp"><div class="cap">${cap}</div>${rows.map(([lab,v,txt,t])=>`<div class="br"><span>${esc(lab)}</span><div class="tr"><b class="${t}" style="width:${Math.max(3,Math.abs(v)/m*100).toFixed(1)}%"></b></div><em class="${t}">${txt}</em></div>`).join('')}</div>`};
+$('#feat').innerHTML=WORK.filter(w=>w.feat).map(w=>`<article class="fcard"><div class="sec"><span>${w.ind}</span><em>${w.disc.slice(0,2).join(' · ')}</em></div><a href="#${w.id}" class="t">${w.t}</a><div class="f"><div class="n ${w.tone}">${w.n}</div><p>${esc(w.l)}</p></div>${bars(w.cmp)}<dl class="meta"><dt>Problem</dt><dd>${esc(w.p)}</dd><dt>Recommendation</dt><dd>${esc(w.r)}</dd></dl><div class="links"><a class="p" href="#${w.id}">Read the case study</a><a href="${GHB}${w.repo}">Code on GitHub</a></div></article>`).join('');
+$('#cards').innerHTML=WORK.map(w=>`<article class="item" data-ind="${w.ind}" data-disc="${w.disc.join('|')}" data-tool="${w.tools.join('|')}"><div class="lt"><small>${w.ind} · ${w.disc.join(' · ')}</small><a href="#${w.id}" class="t">${w.t}</a><p><b class="${w.tone}">${w.n}</b> ${esc(w.l)}</p><div class="tags">${w.tools.map(x=>`<span>${x}</span>`).join('')}</div></div><div class="links"><a class="p" href="#${w.id}">Case study and demo</a><a href="${GHB}${w.repo}">GitHub</a></div></article>`).join('');
+{const uniq=a=>[...new Set(a)].sort();const fill=(id,all,vals)=>{$(id).innerHTML=`<option value="">${all}</option>`+vals.map(v=>`<option>${v}</option>`).join('')};
+ fill('#flt-ind','All industries',uniq(WORK.map(w=>w.ind)));fill('#flt-disc','All kinds of work',uniq(WORK.flatMap(w=>w.disc)));fill('#flt-tool','All tools',uniq(WORK.flatMap(w=>w.tools)));
+ const apply=()=>{const i=$('#flt-ind').value,d=$('#flt-disc').value,t=$('#flt-tool').value;let n=0;$$('#cards .item').forEach(c=>{const ok=(!i||c.dataset.ind===i)&&(!d||c.dataset.disc.split('|').includes(d))&&(!t||c.dataset.tool.split('|').includes(t));c.hidden=!ok;n+=ok});$('#flt-count').textContent=n===WORK.length?'Showing all 6 projects':`Showing ${n} of ${WORK.length} projects`+(n?'':'. Try another filter or reset.')};
+ ['#flt-ind','#flt-disc','#flt-tool'].forEach(s=>$(s).addEventListener('change',apply));$('#flt-reset').addEventListener('click',()=>{['#flt-ind','#flt-disc','#flt-tool'].forEach(s=>$(s).value='');apply()});apply()}
+$('#pins').innerHTML=WORK.map(w=>`<a class="pin${w.lf?' l':''}" href="#${w.id}" style="left:${w.x}%;top:${w.y}%" title="${w.ind}: ${w.t}"><i></i><span><b>${w.city}</b></span></a>`).join('');
+const PKG=[['Data health check','$3,500','2 weeks',['Review of your data sources and metric definitions','Data-quality scorecard','A prioritized 90-day plan'],'Teams that don’t trust their numbers yet'],
+ ['Dashboard build','$7,500','3 to 5 weeks',['Tested data models (dbt or SQL)','Power BI report with clear metric definitions','Handover session for your team'],'Leaders who need one source of truth'],
+ ['Predictive model','$15,000','6 to 10 weeks',['Model tested on data it hasn’t seen','Thresholds set from your real costs','Documentation your team can maintain'],'Churn, fraud, forecasting and risk questions'],
+ ['Monthly analytics support','$3,000 a month','About 1 day a week',['Dashboard upkeep and new reports','Analysis on request','A monthly metrics review'],'Small teams without an analyst']];
+$('#svc').innerHTML=PKG.map(([t,p,d,li,fit],i)=>`<div class="pkg${i===1?' hot':''}"><h3>${t}</h3><div class="pr">from ${p}<small>${d}</small></div><ul>${li.map(x=>`<li>${x}</li>`).join('')}</ul><p class="fit">Best for: ${fit}</p></div>`).join('');
+const FAQ=[['all','Are these projects from real companies?','No. They’re independent portfolio projects built on synthetic data shaped on public Canadian sources, so I can show all the code and results. My professional experience is listed under Experience.'],
+ ['all','Can you share your past client work?','No. My work at Infocorptus Solutions is covered by a confidentiality agreement, so I don’t share client names, data or results. I’m happy to walk through any project on this site in detail instead.'],
+ ['hire','What roles are you looking for?','Data analyst, BI analyst and data scientist roles, full-time or contract, in '+CONFIG.city+', hybrid or remote within Canada.'],
+ ['hire','Why do the live demos show different numbers?','Each demo re-creates the method in your browser with its own smaller dataset. The headline numbers come from the Python code on GitHub, which is the version to quote.'],
+ ['proj','How do you price freelance work?','A fixed scope and fixed price for the packages above, agreed after a free 20-minute call. Ongoing work runs on a monthly retainer.'],
+ ['proj','Can you work inside our systems?','Yes. I prefer to work in your own environment under an NDA, so your data never leaves it, and I follow your access and security rules.'],
+ ['all','Which tools do you use?','Mostly Python, SQL, Power BI and dbt, with scikit-learn for modelling and FastAPI and Docker to deploy. At work I’ve also used Spark, Tableau, TensorFlow and large language models. I’m happy to work in whatever stack your team already uses.'],
+ ['proj','What happens after a project ends?','You get documentation, a recorded walkthrough and 30 days of support.']];
+$('#faqs').innerHTML=FAQ.map(([a,q,t])=>`<details data-for="${a}"><summary>${q}</summary><p>${t}</p></details>`).join('');
+{const tick=()=>{try{$('#clock-line').textContent=new Intl.DateTimeFormat('en-CA',{hour:'numeric',minute:'2-digit',timeZone:'America/Toronto'}).format(new Date())+' in Toronto'}catch(e){}};tick();setInterval(tick,30000)}
+const NAV={hire:[['#featured','Work'],['#experience','Experience'],['#skills','Skills'],['#about','About'],['#contact','Get in touch',1]],proj:[['#services','Services'],['#featured','Work'],['#about','About'],['#contact','Get in touch',1]]};
+const AUD={hire:{t:'I help businesses understand what’s happening, why it’s happening, and what to do next.',l:'I spent nearly three years as a data scientist at an IT consulting firm and recently finished a Master’s in Analytics in Toronto. I like work that ends in a decision: which alerts to review, which shifts to move, which customers to target.',c:['Explore my work','#featured'],av:CONFIG.availHire,ct:'Let’s talk about the role',why:0},
+ proj:{t:'I help teams get clear answers from their data, and act on them.',l:'Fixed-scope help for Canadian teams: a check-up on the data you have, Power BI dashboards people trust, and predictive models handed over with documentation.',c:['See how I can help','#services'],av:CONFIG.availProj,ct:'Tell me about your project',why:1}};
+function setAud(k){const a=AUD[k];document.body.dataset.aud=k;$('#aud-hire').setAttribute('aria-pressed',k==='hire');$('#aud-proj').setAttribute('aria-pressed',k==='proj');$('#h-title').textContent=a.t;$('#h-lede').textContent=a.l;$('#h-cta').textContent=a.c[0];$('#h-cta').href=a.c[1];$('#avail-text').textContent=a.av;$('#c-title').textContent=a.ct;$('#f-why').selectedIndex=a.why;$('#f-proj').hidden=a.why===0;
+  $('#nav').innerHTML=NAV[k].map(([h,t,c])=>`<a href="${h}"${c?' class="navcta"':''}>${t}</a>`).join('');try{localStorage.setItem('aud',k)}catch(e){}}
+$('#aud-hire').addEventListener('click',()=>setAud('hire'));$('#aud-proj').addEventListener('click',()=>setAud('proj'));
+{let k='hire';try{k=localStorage.getItem('aud')||'hire'}catch(e){}setAud(AUD[k]?k:'hire')}
+$('#f-why').addEventListener('change',()=>{$('#f-proj').hidden=!/project|contract/i.test($('#f-why').value)});
+$('#cform').addEventListener('submit',async e=>{e.preventDefault();const n=$('#f-name').value.trim(),m=$('#f-mail').value.trim(),msg=$('#f-msg').value.trim(),st=$('#f-stat');
+  if(!n||!m||!msg){st.textContent='Please fill in your name, email and message.';return}
+  if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(m)){st.textContent='That email address doesn’t look right.';return}
+  const body=`Hi ${CONFIG.name},\n\nI'm reaching out about: ${$('#f-why').value}${$('#f-proj').hidden?'':'\nBudget: '+$('#f-bud').value}\n\n${msg}\n\n${n}\n${m}`;
+  let ok=false;try{await navigator.clipboard.writeText(body);ok=true}catch(err){}
+  st.innerHTML=(ok?'<b>Copied.</b> Paste it into an email to ':'Send this message by email to ')+esc(CONFIG.email)+'. <a href="mailto:'+esc(CONFIG.email)+'?subject='+encodeURIComponent('Hello from your portfolio')+'&body='+encodeURIComponent(body)+'">Open in your email app</a>'});
+/* executive / technical view on case studies */
+function setDepth(k){document.body.dataset.depth=k;$$('[data-depth]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.depth===k));try{localStorage.setItem('depth',k)}catch(e){}}
+$$('button[data-depth]').forEach(b=>b.addEventListener('click',()=>setDepth(b.dataset.depth)));
+{let k='exec';try{k=localStorage.getItem('depth')||'exec'}catch(e){}setDepth(k==='tech'?'tech':'exec')}
+{const cv=$('#topo'),hero=cv.parentElement;const drawTopo=()=>{const W=hero.clientWidth,H=hero.clientHeight;if(!W||!H)return;const d=devicePixelRatio||1;cv.width=W*d;cv.height=H*d;const g=cv.getContext('2d');g.scale(d,d);g.clearRect(0,0,W,H);
+  const r=rng(77),cs=12,nx=Math.ceil(W/cs)+1,ny=Math.ceil(H/cs)+1,oct=[[220,1],[100,.45],[48,.18]].map(([sc,a])=>{const gw=Math.ceil(W/sc)+3,gh=Math.ceil(H/sc)+3;return{sc,a,gw,v:Array.from({length:gw*gh},()=>r())}});
+  const f=(x,y)=>{let s=0;for(const o of oct){const fx=x/o.sc,fy=y/o.sc,ix=Math.floor(fx),iy=Math.floor(fy),tx=fx-ix,ty=fy-iy,sx=tx*tx*(3-2*tx),sy=ty*ty*(3-2*ty),v=o.v,gw=o.gw;s+=o.a*((v[iy*gw+ix]*(1-sx)+v[iy*gw+ix+1]*sx)*(1-sy)+(v[(iy+1)*gw+ix]*(1-sx)+v[(iy+1)*gw+ix+1]*sx)*sy)}return s+.4*x/W};
+  const F=new Float64Array(nx*ny);let mn=1e9,mx=-1e9;for(let j=0;j<ny;j++)for(let i=0;i<nx;i++){const v=f(i*cs,j*cs);F[j*nx+i]=v;mn=Math.min(mn,v);mx=Math.max(mx,v)}
+  const L=30;for(let k=1;k<L;k++){const lv=mn+(mx-mn)*k/L,idx=k%5===0;g.strokeStyle=idx?'rgba(170,205,218,.22)':'rgba(170,205,218,.09)';g.lineWidth=idx?1.2:.8;g.beginPath();
+    for(let j=0;j<ny-1;j++)for(let i=0;i<nx-1;i++){const a=F[j*nx+i],b=F[j*nx+i+1],c=F[(j+1)*nx+i+1],e=F[(j+1)*nx+i],x=i*cs,y=j*cs;const p=[];
+      if((a<lv)!==(b<lv))p.push([x+cs*(lv-a)/(b-a),y]);if((b<lv)!==(c<lv))p.push([x+cs,y+cs*(lv-b)/(c-b)]);if((e<lv)!==(c<lv))p.push([x+cs*(lv-e)/(c-e),y+cs]);if((a<lv)!==(e<lv))p.push([x,y+cs*(lv-a)/(e-a)]);
+      for(let q=0;q+1<p.length;q+=2){g.moveTo(p[q][0],p[q][1]);g.lineTo(p[q+1][0],p[q+1][1])}}g.stroke()}};
+  const topoRO=new ResizeObserver(drawTopo);topoRO.observe(hero)}
+/* closing band on every case study */
+$$('.view').forEach(v=>{if(v.id==='work')return;const d=document.createElement('div');d.className='band deep';d.innerHTML=`<div class="wrap hire"><h2>Want to talk through this project?</h2><div class="kick"><a class="btn solid" href="#contact">Get in touch</a><a class="btn" href="#projects">See all projects</a></div></div>`;v.appendChild(d)});
+
+$$('[data-v]').forEach(e=>e.textContent=V[e.dataset.v]??'');
+
+/* =================== ROUTER =================== */
+const VIEWS=['work','banking-fraud','ed-flow','mineral-targets','soc-ueba','consulting-margin','telecom-churn'];
+const inited={};const INIT={'banking-fraud':frUpdate,'ed-flow':()=>{edSet(ED0);edUpdate()},'mineral-targets':miUpdate,'soc-ueba':soUpdate,'consulting-margin':coUpdate,'telecom-churn':()=>{abUpdate();teRun()}};
+function route(){let h=location.hash.slice(1)||'work',target=null;if(!VIEWS.includes(h)){const el=document.getElementById(h);const v=el&&el.closest('.view');if(v){target=el;h=v.id}else h='work'}
+  $$('.view').forEach(v=>v.classList.toggle('on',v.id===h));$$('#nav a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+(target&&h==='work'?target.id:h)));
+  if(INIT[h]&&!inited[h]){inited[h]=1;INIT[h]()}
+  if(target)target.scrollIntoView();else scrollTo(0,0);
+  try{const a=$('#nav a.on');a&&a.scrollIntoView({block:'nearest',inline:'nearest'})}catch(e){}}
+addEventListener('hashchange',route);route();
+}
+</script>
+</body>
+</html>
